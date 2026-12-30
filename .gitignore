@@ -1,0 +1,22 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# made by the scripts, can be made again
+build/
+dragons/tex/
+__pycache__/
+*.pyc
+*.blend1
+*.log
+
+# installed packages
+node_modules/
+package-lock.json
+
+# test pictures and copies of files that are already here
+/dragons/city/*.png
+/dragon/dragon_project_backup.zip
+/dragons/creature_collection.zip

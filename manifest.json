@@ -1,0 +1,10219 @@
+{
+ "version": 1,
+ "characters": [
+  {
+   "id": "inox",
+   "file": "roblox_assets/01_Characters/Inox_MAIN.glb",
+   "mb": 0.8,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.29,
+    1.513
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Inox",
+    "age": null,
+    "gender": "boy",
+    "role": "main character (the owner)",
+    "family": null,
+    "eye_color": "dark grey (own face, see faces)"
+   },
+   "face": "inox"
+  },
+  {
+   "id": "luna",
+   "file": "roblox_assets/01_Characters/Luna_MAIN_GIRL.glb",
+   "mb": 0.7,
+   "tris": 9146,
+   "size": [
+    3.684,
+    5.286,
+    1.737
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Luna",
+    "age": null,
+    "gender": "girl",
+    "role": "main girl",
+    "family": null,
+    "eye_color": "green"
+   }
+  },
+  {
+   "id": "character_001",
+   "file": "roblox_assets/01_Characters/Character_001.glb",
+   "mb": 0.46,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.262,
+    1.633
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_002",
+   "file": "roblox_assets/01_Characters/Character_002.glb",
+   "mb": 0.55,
+   "tris": 9066,
+   "size": [
+    3.728,
+    5.195,
+    1.557
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_003",
+   "file": "roblox_assets/01_Characters/Character_003.glb",
+   "mb": 0.61,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.227,
+    1.52
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_004",
+   "file": "roblox_assets/01_Characters/Character_004_Dash.glb",
+   "mb": 0.57,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.154,
+    1.538
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Dash",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_005",
+   "file": "roblox_assets/01_Characters/Character_005_Leo.glb",
+   "mb": 0.57,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.458,
+    1.576
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Leo",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_006",
+   "file": "roblox_assets/01_Characters/Character_006.glb",
+   "mb": 0.66,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.209,
+    1.476
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_007",
+   "file": "roblox_assets/01_Characters/Character_007_Zeno.glb",
+   "mb": 0.62,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.524,
+    1.537
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Zeno",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_008",
+   "file": "roblox_assets/01_Characters/Character_008_Ryo.glb",
+   "mb": 0.48,
+   "tris": 9062,
+   "size": [
+    3.728,
+    5.171,
+    1.538
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Ryo",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_009",
+   "file": "roblox_assets/01_Characters/Character_009_Jay.glb",
+   "mb": 0.52,
+   "tris": 9066,
+   "size": [
+    3.728,
+    5.195,
+    1.557
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Jay",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_010",
+   "file": "roblox_assets/01_Characters/Character_010_Milo.glb",
+   "mb": 0.63,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.424,
+    1.534
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Milo",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_011",
+   "file": "roblox_assets/01_Characters/Character_011_Theo.glb",
+   "mb": 0.61,
+   "tris": 9072,
+   "size": [
+    3.728,
+    5.523,
+    1.593
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Theo",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_012",
+   "file": "roblox_assets/01_Characters/Character_012.glb",
+   "mb": 0.56,
+   "tris": 9066,
+   "size": [
+    3.728,
+    5.422,
+    1.293
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_013",
+   "file": "roblox_assets/01_Characters/Character_013_Finn.glb",
+   "mb": 0.65,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.323,
+    1.532
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Finn",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_014",
+   "file": "roblox_assets/01_Characters/Character_014.glb",
+   "mb": 0.51,
+   "tris": 9142,
+   "size": [
+    3.684,
+    5.219,
+    1.593
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_015",
+   "file": "roblox_assets/01_Characters/Character_015.glb",
+   "mb": 0.63,
+   "tris": 9144,
+   "size": [
+    3.684,
+    5.21,
+    1.51
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_016",
+   "file": "roblox_assets/01_Characters/Character_016_Daisy.glb",
+   "mb": 0.61,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.255,
+    1.586
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Daisy",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_017",
+   "file": "roblox_assets/01_Characters/Character_017_Ruby.glb",
+   "mb": 0.56,
+   "tris": 9146,
+   "size": [
+    3.684,
+    5.298,
+    1.81
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Ruby",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_018",
+   "file": "roblox_assets/01_Characters/Character_018_Zuri.glb",
+   "mb": 0.65,
+   "tris": 9144,
+   "size": [
+    3.684,
+    5.2,
+    1.823
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Zuri",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_019",
+   "file": "roblox_assets/01_Characters/Character_019_Rosie.glb",
+   "mb": 0.61,
+   "tris": 9146,
+   "size": [
+    3.684,
+    5.229,
+    1.606
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Rosie",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_020",
+   "file": "roblox_assets/01_Characters/Character_020_Hana.glb",
+   "mb": 0.64,
+   "tris": 10828,
+   "size": [
+    3.684,
+    5.221,
+    1.55
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Hana",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_021",
+   "file": "roblox_assets/01_Characters/Character_021_Nia.glb",
+   "mb": 0.58,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.318,
+    1.554
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Nia",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_022",
+   "file": "roblox_assets/01_Characters/Character_022_Molly.glb",
+   "mb": 0.62,
+   "tris": 9150,
+   "size": [
+    3.684,
+    5.347,
+    1.587
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Molly",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_023",
+   "file": "roblox_assets/01_Characters/Character_023_Ivy.glb",
+   "mb": 0.64,
+   "tris": 9152,
+   "size": [
+    3.684,
+    5.331,
+    1.561
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Ivy",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_024",
+   "file": "roblox_assets/01_Characters/Character_024_Lila.glb",
+   "mb": 0.63,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.341,
+    1.52
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Lila",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_025",
+   "file": "roblox_assets/01_Characters/Character_025.glb",
+   "mb": 0.66,
+   "tris": 9150,
+   "size": [
+    3.684,
+    5.347,
+    1.557
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_026",
+   "file": "roblox_assets/01_Characters/Character_026_Sky.glb",
+   "mb": 0.66,
+   "tris": 9152,
+   "size": [
+    3.684,
+    5.339,
+    1.559
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Sky",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_027",
+   "file": "roblox_assets/01_Characters/Character_027.glb",
+   "mb": 0.64,
+   "tris": 12118,
+   "size": [
+    3.728,
+    5.125,
+    2.15
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_028",
+   "file": "roblox_assets/01_Characters/Character_028.glb",
+   "mb": 0.69,
+   "tris": 12672,
+   "size": [
+    3.728,
+    5.535,
+    1.989
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_029",
+   "file": "roblox_assets/01_Characters/Character_029.glb",
+   "mb": 0.65,
+   "tris": 12514,
+   "size": [
+    3.728,
+    5.248,
+    2.119
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_030",
+   "file": "roblox_assets/01_Characters/Character_030.glb",
+   "mb": 0.54,
+   "tris": 9800,
+   "size": [
+    3.728,
+    5.262,
+    1.633
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_031",
+   "file": "roblox_assets/01_Characters/Character_031.glb",
+   "mb": 0.59,
+   "tris": 9798,
+   "size": [
+    3.728,
+    5.195,
+    1.557
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_032",
+   "file": "roblox_assets/01_Characters/Character_032.glb",
+   "mb": 0.51,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.262,
+    1.633
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_033",
+   "file": "roblox_assets/01_Characters/Character_033.glb",
+   "mb": 0.66,
+   "tris": 12478,
+   "size": [
+    3.728,
+    5.252,
+    2.071
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_034",
+   "file": "roblox_assets/01_Characters/Character_034.glb",
+   "mb": 0.69,
+   "tris": 12044,
+   "size": [
+    3.728,
+    5.202,
+    2.649
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_035",
+   "file": "roblox_assets/01_Characters/Character_035.glb",
+   "mb": 0.5,
+   "tris": 9990,
+   "size": [
+    3.728,
+    5.195,
+    1.557
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_036",
+   "file": "roblox_assets/01_Characters/Character_036.glb",
+   "mb": 0.72,
+   "tris": 12480,
+   "size": [
+    3.728,
+    5.252,
+    2.071
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_037",
+   "file": "roblox_assets/01_Characters/Character_037_Rex.glb",
+   "mb": 0.61,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.368,
+    1.518
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Rex",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_038",
+   "file": "roblox_assets/01_Characters/Character_038.glb",
+   "mb": 0.64,
+   "tris": 11436,
+   "size": [
+    3.728,
+    5.51,
+    1.521
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_039",
+   "file": "roblox_assets/01_Characters/Character_039.glb",
+   "mb": 0.51,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.458,
+    1.576
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_040",
+   "file": "roblox_assets/01_Characters/Character_040_Kage.glb",
+   "mb": 0.49,
+   "tris": 9066,
+   "size": [
+    3.728,
+    5.422,
+    1.293
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Kage",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_041",
+   "file": "roblox_assets/01_Characters/Character_041.glb",
+   "mb": 0.56,
+   "tris": 9062,
+   "size": [
+    3.728,
+    5.171,
+    1.538
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_042",
+   "file": "roblox_assets/01_Characters/Character_042_Chase.glb",
+   "mb": 0.68,
+   "tris": 9992,
+   "size": [
+    3.728,
+    5.29,
+    1.513
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Chase",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_043",
+   "file": "roblox_assets/01_Characters/Character_043_Blaze.glb",
+   "mb": 0.66,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.373,
+    1.511
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Blaze",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_044",
+   "file": "roblox_assets/01_Characters/Character_044_Otis.glb",
+   "mb": 0.7,
+   "tris": 9800,
+   "size": [
+    3.728,
+    5.376,
+    1.532
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Otis",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_045",
+   "file": "roblox_assets/01_Characters/Character_045_Echo.glb",
+   "mb": 0.63,
+   "tris": 11084,
+   "size": [
+    3.728,
+    5.357,
+    1.476
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Echo",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_046",
+   "file": "roblox_assets/01_Characters/Character_046_Neo.glb",
+   "mb": 0.7,
+   "tris": 11084,
+   "size": [
+    3.728,
+    5.602,
+    1.57
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Neo",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_047",
+   "file": "roblox_assets/01_Characters/Character_047_Vex.glb",
+   "mb": 0.57,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.302,
+    1.544
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Vex",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_048",
+   "file": "roblox_assets/01_Characters/Character_048_Ace.glb",
+   "mb": 0.58,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.458,
+    1.576
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Ace",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_049",
+   "file": "roblox_assets/01_Characters/Character_049_Zane.glb",
+   "mb": 0.59,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.154,
+    1.538
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Zane",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_050",
+   "file": "roblox_assets/01_Characters/Character_050.glb",
+   "mb": 0.7,
+   "tris": 12044,
+   "size": [
+    3.728,
+    5.202,
+    2.649
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_051",
+   "file": "roblox_assets/01_Characters/Character_051.glb",
+   "mb": 0.57,
+   "tris": 9992,
+   "size": [
+    3.728,
+    5.226,
+    1.521
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_052",
+   "file": "roblox_assets/01_Characters/Character_052_Noah.glb",
+   "mb": 0.63,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.447,
+    1.52
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Noah",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_053",
+   "file": "roblox_assets/01_Characters/Character_053_Sam.glb",
+   "mb": 0.69,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.419,
+    1.524
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Sam",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_054",
+   "file": "roblox_assets/01_Characters/Character_054_Eli.glb",
+   "mb": 0.74,
+   "tris": 12480,
+   "size": [
+    3.728,
+    5.252,
+    2.071
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Eli",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_055",
+   "file": "roblox_assets/01_Characters/Character_055_Frost.glb",
+   "mb": 0.63,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.424,
+    1.534
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Frost",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_056",
+   "file": "roblox_assets/01_Characters/Character_056_Kai.glb",
+   "mb": 0.75,
+   "tris": 12308,
+   "size": [
+    3.728,
+    5.29,
+    1.735
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Kai",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_057",
+   "file": "roblox_assets/01_Characters/Character_057.glb",
+   "mb": 0.54,
+   "tris": 9146,
+   "size": [
+    3.684,
+    5.298,
+    1.81
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_058",
+   "file": "roblox_assets/01_Characters/Character_058.glb",
+   "mb": 0.53,
+   "tris": 9874,
+   "size": [
+    3.684,
+    5.219,
+    1.593
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_059",
+   "file": "roblox_assets/01_Characters/Character_059.glb",
+   "mb": 0.66,
+   "tris": 9876,
+   "size": [
+    3.684,
+    5.21,
+    1.536
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_060",
+   "file": "roblox_assets/01_Characters/Character_060.glb",
+   "mb": 0.63,
+   "tris": 12198,
+   "size": [
+    3.684,
+    5.125,
+    2.15
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_061",
+   "file": "roblox_assets/01_Characters/Character_061.glb",
+   "mb": 0.65,
+   "tris": 12746,
+   "size": [
+    3.684,
+    5.535,
+    1.989
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_062",
+   "file": "roblox_assets/01_Characters/Character_062.glb",
+   "mb": 0.62,
+   "tris": 9884,
+   "size": [
+    3.684,
+    5.331,
+    1.561
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_063",
+   "file": "roblox_assets/01_Characters/Character_063.glb",
+   "mb": 0.77,
+   "tris": 13196,
+   "size": [
+    3.684,
+    5.486,
+    1.596
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_064",
+   "file": "roblox_assets/01_Characters/Character_064.glb",
+   "mb": 0.64,
+   "tris": 11516,
+   "size": [
+    3.684,
+    5.51,
+    1.52
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_065",
+   "file": "roblox_assets/01_Characters/Character_065_Chloe.glb",
+   "mb": 0.74,
+   "tris": 10828,
+   "size": [
+    3.684,
+    5.336,
+    1.621
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Chloe",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_066",
+   "file": "roblox_assets/01_Characters/Character_066_Amber.glb",
+   "mb": 0.77,
+   "tris": 10828,
+   "size": [
+    3.684,
+    5.328,
+    1.577
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Amber",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_067",
+   "file": "roblox_assets/01_Characters/Character_067_Raven.glb",
+   "mb": 0.61,
+   "tris": 10828,
+   "size": [
+    3.684,
+    5.221,
+    1.55
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Raven",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_068",
+   "file": "roblox_assets/01_Characters/Character_068_Violet.glb",
+   "mb": 0.74,
+   "tris": 10822,
+   "size": [
+    3.684,
+    5.219,
+    1.594
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Violet",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_069",
+   "file": "roblox_assets/01_Characters/Character_069_Scarlet.glb",
+   "mb": 0.58,
+   "tris": 9146,
+   "size": [
+    3.684,
+    5.229,
+    1.588
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Scarlet",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_070",
+   "file": "roblox_assets/01_Characters/Character_070.glb",
+   "mb": 0.56,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.352,
+    1.56
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_071",
+   "file": "roblox_assets/01_Characters/Character_071.glb",
+   "mb": 0.64,
+   "tris": 9150,
+   "size": [
+    3.684,
+    5.347,
+    1.587
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_072",
+   "file": "roblox_assets/01_Characters/Character_072_Pixie.glb",
+   "mb": 0.7,
+   "tris": 11168,
+   "size": [
+    3.684,
+    5.486,
+    1.559
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Pixie",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_073",
+   "file": "roblox_assets/01_Characters/Character_073.glb",
+   "mb": 0.67,
+   "tris": 10824,
+   "size": [
+    3.684,
+    5.2,
+    1.845
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_074",
+   "file": "roblox_assets/01_Characters/Character_074.glb",
+   "mb": 0.56,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.37,
+    1.573
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_075",
+   "file": "roblox_assets/01_Characters/Character_075_Cherry.glb",
+   "mb": 0.74,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.328,
+    1.551
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Cherry",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_076",
+   "file": "roblox_assets/01_Characters/Character_076.glb",
+   "mb": 0.8,
+   "tris": 12676,
+   "size": [
+    3.684,
+    5.58,
+    1.735
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_077",
+   "file": "roblox_assets/01_Characters/Character_077_Paige.glb",
+   "mb": 0.75,
+   "tris": 11560,
+   "size": [
+    3.684,
+    5.341,
+    1.58
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Paige",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_078",
+   "file": "roblox_assets/01_Characters/Character_078_Poppy.glb",
+   "mb": 0.67,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.318,
+    1.554
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Poppy",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_079",
+   "file": "roblox_assets/01_Characters/Character_079_Ella.glb",
+   "mb": 0.61,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.37,
+    1.573
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Ella",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_080",
+   "file": "roblox_assets/01_Characters/Character_080_Nova.glb",
+   "mb": 0.7,
+   "tris": 10826,
+   "size": [
+    3.684,
+    5.229,
+    1.609
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Nova",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_081",
+   "file": "roblox_assets/01_Characters/Character_081.glb",
+   "mb": 0.71,
+   "tris": 10828,
+   "size": [
+    3.684,
+    5.255,
+    1.596
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_082",
+   "file": "roblox_assets/01_Characters/Character_082.glb",
+   "mb": 0.68,
+   "tris": 12558,
+   "size": [
+    3.684,
+    5.252,
+    2.251
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_083",
+   "file": "roblox_assets/01_Characters/Character_083.glb",
+   "mb": 0.54,
+   "tris": 9144,
+   "size": [
+    3.684,
+    5.2,
+    1.823
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_084",
+   "file": "roblox_assets/01_Characters/Character_084.glb",
+   "mb": 0.61,
+   "tris": 9152,
+   "size": [
+    3.684,
+    5.339,
+    1.559
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_085",
+   "file": "roblox_assets/01_Characters/Character_085_Coco.glb",
+   "mb": 0.62,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.352,
+    1.56
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Coco",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_086",
+   "file": "roblox_assets/01_Characters/Character_086_Jade.glb",
+   "mb": 0.7,
+   "tris": 12390,
+   "size": [
+    3.684,
+    5.29,
+    1.735
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Jade",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_087",
+   "file": "roblox_assets/01_Characters/Character_087.glb",
+   "mb": 0.65,
+   "tris": 9144,
+   "size": [
+    3.684,
+    5.21,
+    1.51
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_088",
+   "file": "roblox_assets/01_Characters/Character_088_Aria.glb",
+   "mb": 0.68,
+   "tris": 10832,
+   "size": [
+    3.684,
+    5.331,
+    1.576
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Aria",
+    "age": null,
+    "gender": "girl",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_089",
+   "file": "roblox_assets/01_Characters/Character_089.glb",
+   "mb": 0.75,
+   "tris": 10830,
+   "size": [
+    3.684,
+    5.347,
+    1.577
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_090",
+   "file": "roblox_assets/01_Characters/Character_090.glb",
+   "mb": 0.75,
+   "tris": 13668,
+   "size": [
+    3.684,
+    5.81,
+    2.57
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_091",
+   "file": "roblox_assets/01_Characters/Character_091.glb",
+   "mb": 0.67,
+   "tris": 13444,
+   "size": [
+    3.728,
+    5.432,
+    1.811
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_092",
+   "file": "roblox_assets/01_Characters/Character_092.glb",
+   "mb": 0.82,
+   "tris": 14690,
+   "size": [
+    3.728,
+    5.692,
+    1.979
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_093",
+   "file": "roblox_assets/01_Characters/Character_093.glb",
+   "mb": 0.63,
+   "tris": 11740,
+   "size": [
+    3.728,
+    5.709,
+    1.781
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_094",
+   "file": "roblox_assets/01_Characters/Character_094.glb",
+   "mb": 0.68,
+   "tris": 11740,
+   "size": [
+    3.728,
+    5.709,
+    1.781
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_095",
+   "file": "roblox_assets/01_Characters/Character_095.glb",
+   "mb": 0.74,
+   "tris": 12044,
+   "size": [
+    3.728,
+    5.202,
+    2.59
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_096",
+   "file": "roblox_assets/01_Characters/Character_096.glb",
+   "mb": 0.58,
+   "tris": 12044,
+   "size": [
+    3.728,
+    5.594,
+    2.115
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_097",
+   "file": "roblox_assets/01_Characters/Character_097.glb",
+   "mb": 0.65,
+   "tris": 13102,
+   "size": [
+    3.728,
+    5.116,
+    2.15
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_098",
+   "file": "roblox_assets/01_Characters/Character_098.glb",
+   "mb": 0.6,
+   "tris": 12038,
+   "size": [
+    3.728,
+    5.202,
+    2.233
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_099",
+   "file": "roblox_assets/01_Characters/Character_099.glb",
+   "mb": 0.54,
+   "tris": 9066,
+   "size": [
+    3.728,
+    5.422,
+    1.293
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_100",
+   "file": "roblox_assets/01_Characters/Character_100.glb",
+   "mb": 0.56,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.302,
+    1.544
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_101",
+   "file": "roblox_assets/01_Characters/Character_101.glb",
+   "mb": 0.47,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.262,
+    1.633
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_102",
+   "file": "roblox_assets/01_Characters/Character_102.glb",
+   "mb": 0.53,
+   "tris": 10366,
+   "size": [
+    3.728,
+    5.245,
+    2.256
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_103",
+   "file": "roblox_assets/01_Characters/Character_103.glb",
+   "mb": 0.61,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.363,
+    1.544
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_104",
+   "file": "roblox_assets/01_Characters/Character_104.glb",
+   "mb": 0.71,
+   "tris": 12116,
+   "size": [
+    3.728,
+    5.242,
+    2.133
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_105",
+   "file": "roblox_assets/01_Characters/Character_105.glb",
+   "mb": 0.64,
+   "tris": 9992,
+   "size": [
+    3.728,
+    5.458,
+    1.576
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_106",
+   "file": "roblox_assets/01_Characters/Character_106.glb",
+   "mb": 0.75,
+   "tris": 12480,
+   "size": [
+    3.728,
+    5.252,
+    2.071
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_107",
+   "file": "roblox_assets/01_Characters/Character_107.glb",
+   "mb": 0.69,
+   "tris": 9992,
+   "size": [
+    3.728,
+    5.368,
+    1.518
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_108",
+   "file": "roblox_assets/01_Characters/Character_108_Dante.glb",
+   "mb": 0.56,
+   "tris": 9068,
+   "size": [
+    3.728,
+    5.323,
+    1.532
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": "Dante",
+    "age": null,
+    "gender": "boy",
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_109",
+   "file": "roblox_assets/01_Characters/Character_109.glb",
+   "mb": 0.72,
+   "tris": 11084,
+   "size": [
+    3.728,
+    5.595,
+    1.52
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_110",
+   "file": "roblox_assets/01_Characters/Character_110.glb",
+   "mb": 0.68,
+   "tris": 12116,
+   "size": [
+    3.728,
+    5.242,
+    2.133
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_111",
+   "file": "roblox_assets/01_Characters/Character_111.glb",
+   "mb": 0.59,
+   "tris": 10124,
+   "size": [
+    3.728,
+    5.802,
+    1.511
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_112",
+   "file": "roblox_assets/01_Characters/Character_112.glb",
+   "mb": 0.61,
+   "tris": 10258,
+   "size": [
+    3.728,
+    5.78,
+    1.557
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_113",
+   "file": "roblox_assets/01_Characters/Character_113.glb",
+   "mb": 0.7,
+   "tris": 11176,
+   "size": [
+    3.728,
+    6.089,
+    1.524
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_114",
+   "file": "roblox_assets/01_Characters/Character_114.glb",
+   "mb": 0.71,
+   "tris": 10508,
+   "size": [
+    3.728,
+    5.39,
+    1.476
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_115",
+   "file": "roblox_assets/01_Characters/Character_115.glb",
+   "mb": 0.6,
+   "tris": 11908,
+   "size": [
+    3.728,
+    5.81,
+    2.57
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_116",
+   "file": "roblox_assets/01_Characters/Character_116.glb",
+   "mb": 0.69,
+   "tris": 13316,
+   "size": [
+    3.684,
+    5.432,
+    1.811
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_117",
+   "file": "roblox_assets/01_Characters/Character_117.glb",
+   "mb": 0.81,
+   "tris": 13500,
+   "size": [
+    3.684,
+    5.709,
+    1.781
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_118",
+   "file": "roblox_assets/01_Characters/Character_118.glb",
+   "mb": 0.71,
+   "tris": 11820,
+   "size": [
+    3.684,
+    5.709,
+    1.781
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_119",
+   "file": "roblox_assets/01_Characters/Character_119.glb",
+   "mb": 0.74,
+   "tris": 12120,
+   "size": [
+    3.684,
+    5.202,
+    2.59
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_120",
+   "file": "roblox_assets/01_Characters/Character_120.glb",
+   "mb": 0.76,
+   "tris": 13802,
+   "size": [
+    3.684,
+    5.594,
+    2.115
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_121",
+   "file": "roblox_assets/01_Characters/Character_121.glb",
+   "mb": 0.65,
+   "tris": 10822,
+   "size": [
+    3.684,
+    5.219,
+    1.594
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_122",
+   "file": "roblox_assets/01_Characters/Character_122.glb",
+   "mb": 0.65,
+   "tris": 12128,
+   "size": [
+    3.684,
+    5.202,
+    2.233
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_123",
+   "file": "roblox_assets/01_Characters/Character_123.glb",
+   "mb": 0.54,
+   "tris": 9148,
+   "size": [
+    3.684,
+    5.221,
+    1.52
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_124",
+   "file": "roblox_assets/01_Characters/Character_124.glb",
+   "mb": 0.65,
+   "tris": 10826,
+   "size": [
+    3.684,
+    5.229,
+    1.609
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_125",
+   "file": "roblox_assets/01_Characters/Character_125.glb",
+   "mb": 0.69,
+   "tris": 11628,
+   "size": [
+    3.684,
+    5.603,
+    1.596
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_126",
+   "file": "roblox_assets/01_Characters/Character_126.glb",
+   "mb": 0.76,
+   "tris": 11884,
+   "size": [
+    3.684,
+    5.783,
+    1.577
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_127",
+   "file": "roblox_assets/01_Characters/Character_127.glb",
+   "mb": 0.79,
+   "tris": 12272,
+   "size": [
+    3.684,
+    5.628,
+    1.576
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_128",
+   "file": "roblox_assets/01_Characters/Character_128.glb",
+   "mb": 0.78,
+   "tris": 12348,
+   "size": [
+    3.684,
+    6.117,
+    1.58
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_129",
+   "file": "roblox_assets/01_Characters/Character_129.glb",
+   "mb": 0.76,
+   "tris": 10592,
+   "size": [
+    3.684,
+    5.55,
+    1.559
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_130",
+   "file": "roblox_assets/01_Characters/Character_130.glb",
+   "mb": 0.7,
+   "tris": 10588,
+   "size": [
+    3.684,
+    5.738,
+    1.56
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_131",
+   "file": "roblox_assets/01_Characters/Character_131.glb",
+   "mb": 0.81,
+   "tris": 12020,
+   "size": [
+    3.684,
+    5.91,
+    1.576
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_132",
+   "file": "roblox_assets/01_Characters/Character_132.glb",
+   "mb": 0.56,
+   "tris": 10452,
+   "size": [
+    3.684,
+    5.245,
+    2.256
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_133",
+   "file": "roblox_assets/01_Characters/Character_133.glb",
+   "mb": 0.83,
+   "tris": 12196,
+   "size": [
+    3.684,
+    5.242,
+    2.133
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_134",
+   "file": "roblox_assets/01_Characters/Character_134.glb",
+   "mb": 0.65,
+   "tris": 9152,
+   "size": [
+    3.684,
+    5.339,
+    1.559
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_135",
+   "file": "roblox_assets/01_Characters/Character_135.glb",
+   "mb": 0.64,
+   "tris": 10582,
+   "size": [
+    3.684,
+    5.427,
+    1.593
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_136",
+   "file": "roblox_assets/01_Characters/Character_136.glb",
+   "mb": 0.93,
+   "tris": 16120,
+   "size": [
+    3.684,
+    5.255,
+    1.701
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_137",
+   "file": "roblox_assets/01_Characters/Character_137.glb",
+   "mb": 0.82,
+   "tris": 14238,
+   "size": [
+    3.684,
+    5.252,
+    2.251
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_138",
+   "file": "roblox_assets/01_Characters/Character_138.glb",
+   "mb": 0.81,
+   "tris": 14440,
+   "size": [
+    3.684,
+    5.255,
+    1.701
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_139",
+   "file": "roblox_assets/01_Characters/Character_139.glb",
+   "mb": 0.81,
+   "tris": 11256,
+   "size": [
+    3.684,
+    6.089,
+    1.56
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  },
+  {
+   "id": "character_140",
+   "file": "roblox_assets/01_Characters/Character_140.glb",
+   "mb": 0.73,
+   "tris": 11514,
+   "size": [
+    3.684,
+    5.486,
+    1.81
+   ],
+   "height": 5,
+   "rig": "r15",
+   "floor": -2.05,
+   "bones": [
+    "Root",
+    "HumanoidRootNode",
+    "LowerTorso",
+    "LeftUpperLeg",
+    "LeftLowerLeg",
+    "LeftFoot",
+    "RightUpperLeg",
+    "RightLowerLeg",
+    "RightFoot",
+    "UpperTorso",
+    "Head",
+    "LeftUpperArm",
+    "LeftLowerArm",
+    "LeftHand",
+    "RightUpperArm",
+    "RightLowerArm",
+    "RightHand"
+   ],
+   "materials": [
+    "Body",
+    "Head"
+   ],
+   "meta": {
+    "name": null,
+    "age": null,
+    "gender": null,
+    "role": null,
+    "family": null,
+    "eye_color": null
+   }
+  }
+ ],
+ "buildings": [
+  {
+   "id": "airport",
+   "file": "roblox_assets/06_Story_Places/airport.glb",
+   "mb": 2.06,
+   "tris": 82470,
+   "size": [
+    34,
+    8.66,
+    44
+   ],
+   "parts": [
+    "gate_desk",
+    "gate_door",
+    "gate_sign"
+   ]
+  },
+  {
+   "id": "amusement_park",
+   "file": "roblox_assets/06_Story_Places/amusement_park.glb",
+   "mb": 2.58,
+   "tris": 139017,
+   "size": [
+    80,
+    30.135,
+    80.032
+   ],
+   "parts": [
+    "entrance_gate"
+   ]
+  },
+  {
+   "id": "apartment_building",
+   "file": "roblox_assets/06_Story_Places/apartment_building.glb",
+   "mb": 2.32,
+   "tris": 24733,
+   "size": [
+    28.253,
+    21.955,
+    20.43
+   ],
+   "parts": [
+    "entrance_door",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "glass_window_17",
+    "glass_window_18",
+    "glass_window_19",
+    "glass_window_20",
+    "glass_window_21",
+    "glass_window_22",
+    "glass_window_23",
+    "glass_window_24",
+    "glass_window_25",
+    "glass_window_26",
+    "glass_window_27",
+    "glass_window_28",
+    "glass_window_29",
+    "glass_window_30",
+    "glass_window_31",
+    "glass_window_32",
+    "glass_window_33",
+    "glass_window_34",
+    "glass_window_35",
+    "glass_window_36",
+    "glass_window_37",
+    "glass_window_38",
+    "glass_window_39",
+    "glass_window_40",
+    "glass_window_41",
+    "glass_window_42",
+    "glass_window_43",
+    "glass_window_44",
+    "glass_window_45",
+    "glass_window_46",
+    "glass_window_47",
+    "glass_window_48",
+    "glass_window_49",
+    "glass_window_50",
+    "glass_window_51",
+    "glass_window_52",
+    "glass_window_53",
+    "glass_window_54",
+    "glass_window_55",
+    "glass_window_56",
+    "glass_window_57",
+    "glass_window_58",
+    "glass_window_59",
+    "glass_window_60",
+    "glass_window_61",
+    "glass_window_62",
+    "glass_window_63",
+    "glass_window_64",
+    "glass_window_65",
+    "glass_window_66",
+    "glass_window_67",
+    "glass_window_68",
+    "glass_window_69",
+    "glass_window_70",
+    "glass_window_71",
+    "glass_window_72",
+    "glass_window_73",
+    "glass_window_74",
+    "glass_window_75",
+    "glass_window_76",
+    "glass_window_77",
+    "glass_window_78",
+    "glass_window_79",
+    "glass_window_80",
+    "glass_window_81",
+    "glass_window_82",
+    "glass_window_83",
+    "glass_window_84",
+    "glass_window_85",
+    "glass_window_86",
+    "glass_window_87",
+    "glass_window_88",
+    "glass_window_89",
+    "glass_window_90",
+    "glass_window_91",
+    "glass_window_92",
+    "glass_window_93",
+    "glass_window_94",
+    "glass_window_95",
+    "glass_window_96",
+    "glass_window_97",
+    "glass_window_98",
+    "glass_window_99",
+    "glass_window_100",
+    "glass_window_101",
+    "glass_window_102",
+    "glass_window_103",
+    "glass_window_104",
+    "glass_window_105",
+    "glass_window_106",
+    "glass_window_107",
+    "glass_window_108",
+    "glass_window_109",
+    "glass_window_110",
+    "glass_window_111",
+    "glass_window_112",
+    "glass_window_113",
+    "glass_window_114",
+    "glass_window_115",
+    "glass_window_116",
+    "glass_window_117",
+    "glass_window_118",
+    "glass_window_119"
+   ]
+  },
+  {
+   "id": "apartment_room",
+   "file": "roblox_assets/06_Story_Places/apartment_room.glb",
+   "mb": 1.23,
+   "tris": 41312,
+   "size": [
+    7.05,
+    2.88,
+    5.54
+   ],
+   "parts": [
+    "behind_doors",
+    "door",
+    "fridge_door",
+    "oven_door"
+   ]
+  },
+  {
+   "id": "beach",
+   "file": "roblox_assets/06_Story_Places/beach.glb",
+   "mb": 1.28,
+   "tris": 60445,
+   "size": [
+    60,
+    8.971,
+    40
+   ],
+   "parts": []
+  },
+  {
+   "id": "bus_stop",
+   "file": "roblox_assets/06_Story_Places/bus_stop.glb",
+   "mb": 0.47,
+   "tris": 7857,
+   "size": [
+    6.4,
+    2.8,
+    2.92
+   ],
+   "parts": []
+  },
+  {
+   "id": "cabin",
+   "file": "roblox_assets/06_Story_Places/cabin.glb",
+   "mb": 2.19,
+   "tris": 36965,
+   "size": [
+    12.651,
+    5.834,
+    10.99
+   ],
+   "parts": [
+    "door"
+   ]
+  },
+  {
+   "id": "cafe",
+   "file": "roblox_assets/06_Story_Places/cafe.glb",
+   "mb": 1.66,
+   "tris": 40002,
+   "size": [
+    11.141,
+    3.68,
+    8.35
+   ],
+   "parts": [
+    "behind_doors",
+    "door",
+    "window_plants"
+   ]
+  },
+  {
+   "id": "cinema",
+   "file": "roblox_assets/06_Story_Places/cinema.glb",
+   "mb": 1.51,
+   "tris": 33416,
+   "size": [
+    19.79,
+    8,
+    17.01
+   ],
+   "parts": [
+    "door",
+    "door_2"
+   ]
+  },
+  {
+   "id": "city_blocks",
+   "file": "roblox_assets/06_Story_Places/city_blocks.glb",
+   "mb": 1.41,
+   "tris": 36731,
+   "size": [
+    134,
+    120.27,
+    74
+   ],
+   "parts": []
+  },
+  {
+   "id": "court_room",
+   "file": "roblox_assets/06_Story_Places/court_room.glb",
+   "mb": 1.31,
+   "tris": 31247,
+   "size": [
+    15.039,
+    5.13,
+    11.869
+   ],
+   "parts": [
+    "door"
+   ]
+  },
+  {
+   "id": "family_house",
+   "file": "roblox_assets/06_Story_Places/family_house.glb",
+   "mb": 2.68,
+   "tris": 44847,
+   "size": [
+    19.62,
+    8.825,
+    15
+   ],
+   "parts": [
+    "back_door",
+    "front_door",
+    "garage_door"
+   ]
+  },
+  {
+   "id": "farm",
+   "file": "roblox_assets/06_Story_Places/farm.glb",
+   "mb": 2.74,
+   "tris": 77192,
+   "size": [
+    60,
+    12.131,
+    60.05
+   ],
+   "parts": [
+    "barn_door_L",
+    "barn_door_R"
+   ]
+  },
+  {
+   "id": "fast_food",
+   "file": "roblox_assets/06_Story_Places/fast_food.glb",
+   "mb": 1.53,
+   "tris": 41403,
+   "size": [
+    15.039,
+    4.92,
+    12.725
+   ],
+   "parts": [
+    "door",
+    "door_2",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5"
+   ]
+  },
+  {
+   "id": "fire_station",
+   "file": "roblox_assets/06_Story_Places/fire_station.glb",
+   "mb": 2.38,
+   "tris": 69513,
+   "size": [
+    24.517,
+    10.104,
+    23.299
+   ],
+   "parts": [
+    "garage_door_1",
+    "garage_door_2",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "side_door"
+   ]
+  },
+  {
+   "id": "forest",
+   "file": "roblox_assets/06_Story_Places/forest.glb",
+   "mb": 1.51,
+   "tris": 29346,
+   "size": [
+    60.064,
+    9.735,
+    60.104
+   ],
+   "parts": []
+  },
+  {
+   "id": "gas_station",
+   "file": "roblox_assets/06_Story_Places/gas_station.glb",
+   "mb": 2.4,
+   "tris": 61750,
+   "size": [
+    25.72,
+    6.713,
+    21.102
+   ],
+   "parts": [
+    "glass_window_1",
+    "shop_door"
+   ]
+  },
+  {
+   "id": "graveyard",
+   "file": "roblox_assets/06_Story_Places/graveyard.glb",
+   "mb": 1.77,
+   "tris": 33005,
+   "size": [
+    30,
+    6.97,
+    30.04
+   ],
+   "parts": [
+    "gate",
+    "gate_arch"
+   ]
+  },
+  {
+   "id": "home_attic",
+   "file": "roblox_assets/06_Story_Places/home_attic.glb",
+   "mb": 0.78,
+   "tris": 21056,
+   "size": [
+    8.46,
+    5.214,
+    6.2
+   ],
+   "parts": []
+  },
+  {
+   "id": "home_basement",
+   "file": "roblox_assets/06_Story_Places/home_basement.glb",
+   "mb": 0.96,
+   "tris": 20812,
+   "size": [
+    9.02,
+    2.58,
+    6.266
+   ],
+   "parts": [
+    "behind_doors",
+    "door"
+   ]
+  },
+  {
+   "id": "home_bathroom",
+   "file": "roblox_assets/06_Story_Places/home_bathroom.glb",
+   "mb": 0.72,
+   "tris": 18889,
+   "size": [
+    4.046,
+    2.88,
+    2.74
+   ],
+   "parts": [
+    "behind_doors",
+    "door"
+   ]
+  },
+  {
+   "id": "home_bedroom_kid",
+   "file": "roblox_assets/06_Story_Places/home_bedroom_kid.glb",
+   "mb": 1.03,
+   "tris": 34664,
+   "size": [
+    5.02,
+    2.88,
+    3.766
+   ],
+   "parts": [
+    "behind_doors",
+    "door",
+    "toy_box_lid"
+   ]
+  },
+  {
+   "id": "home_bedroom_parents",
+   "file": "roblox_assets/06_Story_Places/home_bedroom_parents.glb",
+   "mb": 0.91,
+   "tris": 22564,
+   "size": [
+    6.106,
+    2.88,
+    4.783
+   ],
+   "parts": [
+    "behind_doors",
+    "door",
+    "wardrobe_door"
+   ]
+  },
+  {
+   "id": "home_bedroom_teen",
+   "file": "roblox_assets/06_Story_Places/home_bedroom_teen.glb",
+   "mb": 1.02,
+   "tris": 30420,
+   "size": [
+    5.52,
+    2.88,
+    4.24
+   ],
+   "parts": [
+    "behind_doors",
+    "closet_door",
+    "door",
+    "drawers",
+    "window"
+   ]
+  },
+  {
+   "id": "home_garage",
+   "file": "roblox_assets/06_Story_Places/home_garage.glb",
+   "mb": 0.6,
+   "tris": 20658,
+   "size": [
+    7.02,
+    2.88,
+    6.266
+   ],
+   "parts": [
+    "behind_doors",
+    "garage_door",
+    "house_door"
+   ]
+  },
+  {
+   "id": "home_hallway",
+   "file": "roblox_assets/06_Story_Places/home_hallway.glb",
+   "mb": 0.77,
+   "tris": 16746,
+   "size": [
+    8.332,
+    4.25,
+    2.969
+   ],
+   "parts": [
+    "behind_doors",
+    "door_1",
+    "door_2",
+    "door_3"
+   ]
+  },
+  {
+   "id": "home_kitchen",
+   "file": "roblox_assets/06_Story_Places/home_kitchen.glb",
+   "mb": 0.79,
+   "tris": 32388,
+   "size": [
+    6.164,
+    2.88,
+    4.376
+   ],
+   "parts": [
+    "behind_doors",
+    "fridge_door",
+    "oven_door"
+   ]
+  },
+  {
+   "id": "home_living",
+   "file": "roblox_assets/06_Story_Places/home_living.glb",
+   "mb": 1.02,
+   "tris": 29526,
+   "size": [
+    6.329,
+    2.88,
+    6.113
+   ],
+   "parts": []
+  },
+  {
+   "id": "home_yard",
+   "file": "roblox_assets/06_Story_Places/home_yard.glb",
+   "mb": 2.32,
+   "tris": 46707,
+   "size": [
+    20,
+    8.611,
+    30
+   ],
+   "parts": [
+    "back_door",
+    "gate",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "glass_window_17"
+   ]
+  },
+  {
+   "id": "hospital",
+   "file": "roblox_assets/06_Story_Places/hospital.glb",
+   "mb": 2.48,
+   "tris": 40552,
+   "size": [
+    54,
+    16.507,
+    40
+   ],
+   "parts": [
+    "entrance_door_L",
+    "entrance_door_R",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "glass_window_17",
+    "glass_window_18",
+    "glass_window_19",
+    "glass_window_20",
+    "glass_window_21",
+    "glass_window_22",
+    "glass_window_23",
+    "glass_window_24",
+    "glass_window_25",
+    "glass_window_26",
+    "glass_window_27",
+    "glass_window_28",
+    "glass_window_29",
+    "glass_window_30",
+    "glass_window_31",
+    "glass_window_32",
+    "glass_window_33",
+    "glass_window_34",
+    "glass_window_35",
+    "glass_window_36",
+    "glass_window_37",
+    "glass_window_38",
+    "glass_window_39",
+    "glass_window_40",
+    "glass_window_41",
+    "glass_window_42",
+    "glass_window_43",
+    "glass_window_44",
+    "glass_window_45",
+    "glass_window_46",
+    "glass_window_47",
+    "glass_window_48",
+    "glass_window_49",
+    "glass_window_50",
+    "glass_window_51",
+    "glass_window_52",
+    "glass_window_53",
+    "glass_window_54",
+    "glass_window_55",
+    "glass_window_56",
+    "glass_window_57",
+    "glass_window_58",
+    "glass_window_59",
+    "glass_window_60",
+    "glass_window_61",
+    "glass_window_62",
+    "glass_window_63",
+    "glass_window_64",
+    "glass_window_65",
+    "glass_window_66",
+    "glass_window_67",
+    "glass_window_68",
+    "glass_window_69",
+    "glass_window_70",
+    "glass_window_71",
+    "glass_window_72",
+    "glass_window_73",
+    "glass_window_74",
+    "glass_window_75",
+    "glass_window_76",
+    "glass_window_77",
+    "glass_window_78",
+    "glass_window_79",
+    "glass_window_80",
+    "glass_window_81",
+    "glass_window_82",
+    "glass_window_83",
+    "glass_window_84",
+    "glass_window_85",
+    "glass_window_86",
+    "glass_window_87",
+    "glass_window_88",
+    "glass_window_89",
+    "glass_window_90",
+    "glass_window_91",
+    "glass_window_92",
+    "glass_window_93",
+    "glass_window_94",
+    "glass_window_95",
+    "glass_window_96",
+    "glass_window_97",
+    "glass_window_98",
+    "glass_window_99",
+    "glass_window_100",
+    "glass_window_101",
+    "glass_window_102",
+    "glass_window_103",
+    "glass_window_104",
+    "glass_window_105",
+    "glass_window_106",
+    "glass_window_107",
+    "glass_window_108",
+    "glass_window_109",
+    "glass_window_110",
+    "glass_window_111",
+    "glass_window_112",
+    "glass_window_113",
+    "glass_window_114",
+    "glass_window_115",
+    "glass_window_116",
+    "glass_window_117",
+    "glass_window_118",
+    "glass_window_119",
+    "glass_window_120",
+    "glass_window_121",
+    "glass_window_122",
+    "glass_window_123",
+    "glass_window_124",
+    "glass_window_125",
+    "glass_window_126",
+    "glass_window_127",
+    "glass_window_128",
+    "glass_window_129",
+    "glass_window_130",
+    "glass_window_131",
+    "glass_window_132",
+    "glass_window_133",
+    "glass_window_134",
+    "glass_window_135",
+    "glass_window_136"
+   ]
+  },
+  {
+   "id": "hospital_lobby",
+   "file": "roblox_assets/06_Story_Places/hospital_lobby.glb",
+   "mb": 1.26,
+   "tris": 44531,
+   "size": [
+    16.161,
+    4.18,
+    13.571
+   ],
+   "parts": [
+    "behind_doors",
+    "door"
+   ]
+  },
+  {
+   "id": "hospital_room",
+   "file": "roblox_assets/06_Story_Places/hospital_room.glb",
+   "mb": 0.73,
+   "tris": 18716,
+   "size": [
+    6.046,
+    3.18,
+    4.24
+   ],
+   "parts": [
+    "behind_doors",
+    "door"
+   ]
+  },
+  {
+   "id": "house_creepy",
+   "file": "roblox_assets/06_Story_Places/house_creepy.glb",
+   "mb": 1.62,
+   "tris": 17852,
+   "size": [
+    13.08,
+    11.792,
+    13
+   ],
+   "parts": [
+    "front_door",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "window_1"
+   ]
+  },
+  {
+   "id": "house_modern",
+   "file": "roblox_assets/06_Story_Places/house_modern.glb",
+   "mb": 1.34,
+   "tris": 17298,
+   "size": [
+    17.797,
+    7.189,
+    14.5
+   ],
+   "parts": [
+    "front_door",
+    "garage_door"
+   ]
+  },
+  {
+   "id": "house_poor",
+   "file": "roblox_assets/06_Story_Places/house_poor.glb",
+   "mb": 0.97,
+   "tris": 11248,
+   "size": [
+    8,
+    4.2,
+    7.4
+   ],
+   "parts": [
+    "door"
+   ]
+  },
+  {
+   "id": "house_small",
+   "file": "roblox_assets/06_Story_Places/house_small.glb",
+   "mb": 2.57,
+   "tris": 38182,
+   "size": [
+    11.575,
+    5.887,
+    11.501
+   ],
+   "parts": [
+    "front_door"
+   ]
+  },
+  {
+   "id": "lake",
+   "file": "roblox_assets/06_Story_Places/lake.glb",
+   "mb": 1.77,
+   "tris": 40408,
+   "size": [
+    51.412,
+    13.469,
+    50.686
+   ],
+   "parts": []
+  },
+  {
+   "id": "mall",
+   "file": "roblox_assets/06_Story_Places/mall.glb",
+   "mb": 1.91,
+   "tris": 110803,
+   "size": [
+    39.79,
+    10.192,
+    31.295
+   ],
+   "parts": [
+    "door_L",
+    "door_R"
+   ]
+  },
+  {
+   "id": "mansion",
+   "file": "roblox_assets/06_Story_Places/mansion.glb",
+   "mb": 2.93,
+   "tris": 56697,
+   "size": [
+    50.06,
+    12.787,
+    50.205
+   ],
+   "parts": [
+    "front_door",
+    "front_door_2",
+    "gate_L",
+    "gate_R",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "glass_window_17",
+    "glass_window_18",
+    "glass_window_19",
+    "glass_window_20",
+    "glass_window_21",
+    "glass_window_22",
+    "glass_window_23",
+    "glass_window_24",
+    "glass_window_25",
+    "glass_window_26",
+    "glass_window_27",
+    "glass_window_28",
+    "glass_window_29",
+    "glass_window_30",
+    "glass_window_31",
+    "glass_window_32",
+    "glass_window_33",
+    "glass_window_34",
+    "glass_window_35",
+    "glass_window_36",
+    "glass_window_37",
+    "glass_window_38",
+    "glass_window_39",
+    "glass_window_40",
+    "glass_window_41",
+    "glass_window_42",
+    "glass_window_43",
+    "glass_window_44",
+    "glass_window_45",
+    "glass_window_46"
+   ]
+  },
+  {
+   "id": "mansion_hall",
+   "file": "roblox_assets/06_Story_Places/mansion_hall.glb",
+   "mb": 1.42,
+   "tris": 57104,
+   "size": [
+    16.218,
+    7.18,
+    12.266
+   ],
+   "parts": [
+    "behind_doors",
+    "front_door",
+    "front_door_2"
+   ]
+  },
+  {
+   "id": "neon_street",
+   "file": "roblox_assets/06_Story_Places/neon_street.glb",
+   "mb": 2.76,
+   "tris": 76540,
+   "size": [
+    40.12,
+    20.1,
+    20.06
+   ],
+   "parts": [
+    "shop_door"
+   ]
+  },
+  {
+   "id": "office",
+   "file": "roblox_assets/06_Story_Places/office.glb",
+   "mb": 2.23,
+   "tris": 54312,
+   "size": [
+    32.599,
+    40.1,
+    32.751
+   ],
+   "parts": [
+    "door",
+    "entrance_door_L",
+    "entrance_door_R"
+   ]
+  },
+  {
+   "id": "park",
+   "file": "roblox_assets/06_Story_Places/park.glb",
+   "mb": 2.53,
+   "tris": 61010,
+   "size": [
+    40.628,
+    7.964,
+    40.311
+   ],
+   "parts": [
+    "slide"
+   ]
+  },
+  {
+   "id": "police_station",
+   "file": "roblox_assets/06_Story_Places/police_station.glb",
+   "mb": 1.81,
+   "tris": 56720,
+   "size": [
+    20.039,
+    7.95,
+    16.709
+   ],
+   "parts": [
+    "cell_door",
+    "door",
+    "door_2",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7"
+   ]
+  },
+  {
+   "id": "prison",
+   "file": "roblox_assets/06_Story_Places/prison.glb",
+   "mb": 1.45,
+   "tris": 44632,
+   "size": [
+    29.764,
+    4.13,
+    13.275
+   ],
+   "parts": [
+    "cell_door_1",
+    "cell_door_2",
+    "cell_door_3",
+    "cell_door_4",
+    "cell_door_5",
+    "cell_door_6",
+    "cell_door_7",
+    "cell_door_8",
+    "cell_door_9",
+    "exit_door",
+    "exit_door_2"
+   ]
+  },
+  {
+   "id": "school",
+   "file": "roblox_assets/06_Story_Places/school.glb",
+   "mb": 2.47,
+   "tris": 50095,
+   "size": [
+    61.019,
+    12.891,
+    40.532
+   ],
+   "parts": [
+    "front_door_L",
+    "front_door_R",
+    "gate",
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "glass_window_17",
+    "glass_window_18",
+    "glass_window_19",
+    "glass_window_20",
+    "glass_window_21",
+    "glass_window_22",
+    "glass_window_23",
+    "glass_window_24",
+    "glass_window_25",
+    "glass_window_26",
+    "glass_window_27",
+    "glass_window_28",
+    "glass_window_29",
+    "glass_window_30",
+    "glass_window_31",
+    "glass_window_32",
+    "glass_window_33",
+    "glass_window_34",
+    "glass_window_35",
+    "glass_window_36",
+    "glass_window_37",
+    "glass_window_38",
+    "glass_window_39",
+    "glass_window_40",
+    "glass_window_41",
+    "glass_window_42",
+    "glass_window_43",
+    "glass_window_44",
+    "glass_window_45",
+    "glass_window_46",
+    "glass_window_47",
+    "glass_window_48",
+    "glass_window_49",
+    "glass_window_50",
+    "glass_window_51",
+    "glass_window_52",
+    "glass_window_53",
+    "glass_window_54",
+    "glass_window_55",
+    "glass_window_56",
+    "glass_window_57",
+    "glass_window_58",
+    "glass_window_59",
+    "glass_window_60",
+    "glass_window_61",
+    "glass_window_62",
+    "glass_window_63",
+    "glass_window_64",
+    "glass_window_65",
+    "glass_window_66",
+    "glass_window_67",
+    "glass_window_68",
+    "glass_window_69",
+    "glass_window_70",
+    "glass_window_71",
+    "glass_window_72",
+    "glass_window_73",
+    "glass_window_74",
+    "glass_window_75",
+    "glass_window_76",
+    "glass_window_77",
+    "glass_window_78",
+    "glass_window_79",
+    "glass_window_80",
+    "glass_window_81",
+    "glass_window_82",
+    "glass_window_83",
+    "glass_window_84",
+    "glass_window_85",
+    "glass_window_86",
+    "glass_window_87",
+    "glass_window_88",
+    "glass_window_89",
+    "glass_window_90",
+    "glass_window_91",
+    "glass_window_92",
+    "glass_window_93",
+    "glass_window_94",
+    "glass_window_95",
+    "glass_window_96",
+    "glass_window_97",
+    "glass_window_98",
+    "glass_window_99",
+    "glass_window_100",
+    "glass_window_101",
+    "glass_window_102",
+    "glass_window_103",
+    "glass_window_104",
+    "glass_window_105",
+    "glass_window_106",
+    "glass_window_107",
+    "glass_window_108",
+    "glass_window_109",
+    "glass_window_110",
+    "glass_window_111",
+    "glass_window_112",
+    "glass_window_113",
+    "glass_window_114",
+    "glass_window_115",
+    "glass_window_116",
+    "glass_window_117",
+    "glass_window_118",
+    "glass_window_119",
+    "glass_window_120",
+    "glass_window_121",
+    "glass_window_122",
+    "glass_window_123",
+    "glass_window_124",
+    "glass_window_125",
+    "glass_window_126",
+    "glass_window_127",
+    "glass_window_128",
+    "glass_window_129",
+    "glass_window_130",
+    "glass_window_131",
+    "glass_window_132",
+    "glass_window_133",
+    "glass_window_134",
+    "glass_window_135",
+    "glass_window_136",
+    "glass_window_137",
+    "glass_window_138",
+    "glass_window_139",
+    "glass_window_140",
+    "glass_window_141",
+    "glass_window_142",
+    "glass_window_143",
+    "glass_window_144",
+    "glass_window_145",
+    "glass_window_146",
+    "glass_window_147",
+    "glass_window_148",
+    "glass_window_149",
+    "glass_window_150",
+    "glass_window_151",
+    "glass_window_152",
+    "glass_window_153",
+    "glass_window_154",
+    "glass_window_155"
+   ]
+  },
+  {
+   "id": "school_bathroom",
+   "file": "roblox_assets/06_Story_Places/school_bathroom.glb",
+   "mb": 0.38,
+   "tris": 13552,
+   "size": [
+    7.02,
+    3.18,
+    5.266
+   ],
+   "parts": [
+    "behind_doors",
+    "door",
+    "stall_door_1",
+    "stall_door_2",
+    "stall_door_3"
+   ]
+  },
+  {
+   "id": "school_bus",
+   "file": "roblox_assets/06_Story_Places/school_bus.glb",
+   "mb": 0.71,
+   "tris": 29380,
+   "size": [
+    11.026,
+    3.257,
+    2.92
+   ],
+   "parts": [
+    "door"
+   ]
+  },
+  {
+   "id": "school_cafeteria",
+   "file": "roblox_assets/06_Story_Places/school_cafeteria.glb",
+   "mb": 1.03,
+   "tris": 50882,
+   "size": [
+    21.046,
+    4.18,
+    17.44
+   ],
+   "parts": [
+    "behind_doors",
+    "door_L",
+    "door_R",
+    "oven_door"
+   ]
+  },
+  {
+   "id": "school_classroom",
+   "file": "roblox_assets/06_Story_Places/school_classroom.glb",
+   "mb": 1.06,
+   "tris": 30725,
+   "size": [
+    10.043,
+    3.18,
+    7.363
+   ],
+   "parts": [
+    "behind_doors",
+    "door",
+    "window_1"
+   ]
+  },
+  {
+   "id": "school_entrance",
+   "file": "roblox_assets/06_Story_Places/school_entrance.glb",
+   "mb": 1.54,
+   "tris": 54086,
+   "size": [
+    11.202,
+    3.68,
+    6.366
+   ],
+   "parts": [
+    "behind_doors",
+    "door_sign"
+   ]
+  },
+  {
+   "id": "school_field",
+   "file": "roblox_assets/06_Story_Places/school_field.glb",
+   "mb": 2.38,
+   "tris": 49717,
+   "size": [
+    120,
+    14.7,
+    70
+   ],
+   "parts": []
+  },
+  {
+   "id": "school_gym",
+   "file": "roblox_assets/06_Story_Places/school_gym.glb",
+   "mb": 1.2,
+   "tris": 54613,
+   "size": [
+    31.046,
+    8.18,
+    20.266
+   ],
+   "parts": [
+    "behind_doors",
+    "door_L",
+    "door_R"
+   ]
+  },
+  {
+   "id": "school_hallway",
+   "file": "roblox_assets/06_Story_Places/school_hallway.glb",
+   "mb": 1.35,
+   "tris": 61434,
+   "size": [
+    30.266,
+    3.18,
+    4.8
+   ],
+   "parts": [
+    "behind_doors",
+    "door_1",
+    "door_2",
+    "door_signs"
+   ]
+  },
+  {
+   "id": "school_library",
+   "file": "roblox_assets/06_Story_Places/school_library.glb",
+   "mb": 1.82,
+   "tris": 98465,
+   "size": [
+    16.053,
+    3.68,
+    10.309
+   ],
+   "parts": [
+    "behind_doors",
+    "door"
+   ]
+  },
+  {
+   "id": "school_nurse",
+   "file": "roblox_assets/06_Story_Places/school_nurse.glb",
+   "mb": 0.8,
+   "tris": 28785,
+   "size": [
+    6.02,
+    3.18,
+    4.266
+   ],
+   "parts": [
+    "behind_doors",
+    "door"
+   ]
+  },
+  {
+   "id": "school_office",
+   "file": "roblox_assets/06_Story_Places/school_office.glb",
+   "mb": 0.99,
+   "tris": 28145,
+   "size": [
+    6.02,
+    3.18,
+    4.328
+   ],
+   "parts": [
+    "behind_doors",
+    "door"
+   ]
+  },
+  {
+   "id": "school_rooftop",
+   "file": "roblox_assets/06_Story_Places/school_rooftop.glb",
+   "mb": 0.97,
+   "tris": 12856,
+   "size": [
+    25.28,
+    6.05,
+    15.28
+   ],
+   "parts": [
+    "roof_door"
+   ]
+  },
+  {
+   "id": "shop_row",
+   "file": "roblox_assets/06_Story_Places/shop_row.glb",
+   "mb": 2.77,
+   "tris": 97865,
+   "size": [
+    32.232,
+    7.52,
+    12.713
+   ],
+   "parts": [
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "glass_window_17",
+    "glass_window_18",
+    "glass_window_19",
+    "glass_window_20",
+    "glass_window_21",
+    "glass_window_22",
+    "glass_window_23",
+    "glass_window_24",
+    "glass_window_25",
+    "glass_window_26",
+    "glass_window_27",
+    "glass_window_28",
+    "shop_door_1",
+    "shop_door_2",
+    "shop_door_3",
+    "shop_door_4"
+   ]
+  },
+  {
+   "id": "street_corner",
+   "file": "roblox_assets/06_Story_Places/street_corner.glb",
+   "mb": 1.69,
+   "tris": 19771,
+   "size": [
+    20,
+    6.567,
+    20
+   ],
+   "parts": []
+  },
+  {
+   "id": "street_cross",
+   "file": "roblox_assets/06_Story_Places/street_cross.glb",
+   "mb": 1.58,
+   "tris": 16791,
+   "size": [
+    20,
+    6.409,
+    20
+   ],
+   "parts": []
+  },
+  {
+   "id": "street_straight",
+   "file": "roblox_assets/06_Story_Places/street_straight.glb",
+   "mb": 1.66,
+   "tris": 19244,
+   "size": [
+    20,
+    6.409,
+    20
+   ],
+   "parts": []
+  },
+  {
+   "id": "supermarket",
+   "file": "roblox_assets/06_Story_Places/supermarket.glb",
+   "mb": 2.0,
+   "tris": 138430,
+   "size": [
+    25.266,
+    5.18,
+    20.24
+   ],
+   "parts": [
+    "auto_door_L",
+    "auto_door_R"
+   ]
+  },
+  {
+   "id": "town_square",
+   "file": "roblox_assets/06_Story_Places/town_square.glb",
+   "mb": 2.55,
+   "tris": 46217,
+   "size": [
+    40,
+    15.077,
+    40
+   ],
+   "parts": [
+    "glass_window_1",
+    "glass_window_2",
+    "glass_window_3",
+    "glass_window_4",
+    "glass_window_5",
+    "glass_window_6",
+    "glass_window_7",
+    "glass_window_8",
+    "glass_window_9",
+    "glass_window_10",
+    "glass_window_11",
+    "glass_window_12",
+    "glass_window_13",
+    "glass_window_14",
+    "glass_window_15",
+    "glass_window_16",
+    "glass_window_17",
+    "glass_window_18",
+    "glass_window_19",
+    "glass_window_20",
+    "glass_window_21",
+    "glass_window_22",
+    "glass_window_23",
+    "glass_window_24",
+    "glass_window_25",
+    "glass_window_26",
+    "glass_window_27",
+    "glass_window_28",
+    "glass_window_29",
+    "glass_window_30",
+    "glass_window_31",
+    "glass_window_32",
+    "glass_window_33",
+    "glass_window_34",
+    "glass_window_35",
+    "glass_window_36",
+    "glass_window_37",
+    "glass_window_38",
+    "glass_window_39",
+    "glass_window_40",
+    "glass_window_41",
+    "town_hall_door"
+   ]
+  },
+  {
+   "id": "train_station",
+   "file": "roblox_assets/06_Story_Places/train_station.glb",
+   "mb": 2.23,
+   "tris": 81804,
+   "size": [
+    60,
+    5.03,
+    14
+   ],
+   "parts": [
+    "door_poles",
+    "train_door_L",
+    "train_door_R"
+   ]
+  },
+  {
+   "id": "warehouse",
+   "file": "roblox_assets/06_Story_Places/warehouse.glb",
+   "mb": 1.08,
+   "tris": 57143,
+   "size": [
+    30.6,
+    9.045,
+    21.008
+   ],
+   "parts": [
+    "behind_doors",
+    "big_door",
+    "shutter"
+   ]
+  },
+  {
+   "id": "wedding_hall",
+   "file": "roblox_assets/06_Story_Places/wedding_hall.glb",
+   "mb": 1.86,
+   "tris": 76701,
+   "size": [
+    25.039,
+    7.13,
+    16.609
+   ],
+   "parts": [
+    "door_L",
+    "door_R"
+   ]
+  }
+ ],
+ "animations": [
+  {
+   "id": "angry_stomp",
+   "file": "roblox_assets/13_Animations/angry_stomp.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "backflip",
+   "file": "roblox_assets/13_Animations/backflip.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "id": "be_carried",
+   "file": "roblox_assets/13_Animations/be_carried.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "bed_get_up",
+   "file": "roblox_assets/13_Animations/bed_get_up.glb",
+   "mb": 0.04,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4.4
+    }
+   ]
+  },
+  {
+   "id": "bed_lie_down",
+   "file": "roblox_assets/13_Animations/bed_lie_down.glb",
+   "mb": 0.04,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4.4
+    }
+   ]
+  },
+  {
+   "id": "bed_sleep",
+   "file": "roblox_assets/13_Animations/bed_sleep.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4.5
+    }
+   ]
+  },
+  {
+   "id": "block",
+   "file": "roblox_assets/13_Animations/block.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "bow",
+   "file": "roblox_assets/13_Animations/bow.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "bow_shoot",
+   "file": "roblox_assets/13_Animations/bow_shoot.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.7
+    }
+   ]
+  },
+  {
+   "id": "carry_person",
+   "file": "roblox_assets/13_Animations/carry_person.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "cast_spell",
+   "file": "roblox_assets/13_Animations/cast_spell.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "cheer",
+   "file": "roblox_assets/13_Animations/cheer.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "clap",
+   "file": "roblox_assets/13_Animations/clap.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "climb",
+   "file": "roblox_assets/13_Animations/climb.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "combo_3_hits",
+   "file": "roblox_assets/13_Animations/combo_3_hits.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.7
+    }
+   ]
+  },
+  {
+   "id": "come_here",
+   "file": "roblox_assets/13_Animations/come_here.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "crawl",
+   "file": "roblox_assets/13_Animations/crawl.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "cross_arms",
+   "file": "roblox_assets/13_Animations/cross_arms.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "cry",
+   "file": "roblox_assets/13_Animations/cry.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "cry_on_knees",
+   "file": "roblox_assets/13_Animations/cry_on_knees.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "dance_arm_wave",
+   "file": "roblox_assets/13_Animations/dance_arm_wave.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "dance_bounce",
+   "file": "roblox_assets/13_Animations/dance_bounce.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "dance_disco",
+   "file": "roblox_assets/13_Animations/dance_disco.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "dance_hips",
+   "file": "roblox_assets/13_Animations/dance_hips.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "dance_hype",
+   "file": "roblox_assets/13_Animations/dance_hype.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "dance_pop_star",
+   "file": "roblox_assets/13_Animations/dance_pop_star.glb",
+   "mb": 0.04,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "dance_robot",
+   "file": "roblox_assets/13_Animations/dance_robot.glb",
+   "mb": 0.04,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "dance_shuffle",
+   "file": "roblox_assets/13_Animations/dance_shuffle.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "dance_spin",
+   "file": "roblox_assets/13_Animations/dance_spin.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "dizzy",
+   "file": "roblox_assets/13_Animations/dizzy.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "id": "dodge_back",
+   "file": "roblox_assets/13_Animations/dodge_back.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "drink",
+   "file": "roblox_assets/13_Animations/drink.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2.2
+    }
+   ]
+  },
+  {
+   "id": "eat",
+   "file": "roblox_assets/13_Animations/eat.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "facepalm",
+   "file": "roblox_assets/13_Animations/facepalm.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "faint",
+   "file": "roblox_assets/13_Animations/faint.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "file": "roblox_assets/13_Animations/fall.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "fight_stance",
+   "file": "roblox_assets/13_Animations/fight_stance.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.9
+    }
+   ]
+  },
+  {
+   "id": "get_hit",
+   "file": "roblox_assets/13_Animations/get_hit.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.6
+    }
+   ]
+  },
+  {
+   "id": "get_up",
+   "file": "roblox_assets/13_Animations/get_up.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "give_item",
+   "file": "roblox_assets/13_Animations/give_item.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "ground_slam",
+   "file": "roblox_assets/13_Animations/ground_slam.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "id": "hands_on_hips",
+   "file": "roblox_assets/13_Animations/hands_on_hips.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "heart_eyes",
+   "file": "roblox_assets/13_Animations/heart_eyes.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "high_five",
+   "file": "roblox_assets/13_Animations/high_five.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "hold_hands_walk_left_hand",
+   "file": "roblox_assets/13_Animations/hold_hands_walk_left_hand.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "id": "hold_hands_walk_right_hand",
+   "file": "roblox_assets/13_Animations/hold_hands_walk_right_hand.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "id": "hug",
+   "file": "roblox_assets/13_Animations/hug.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "idle",
+   "file": "roblox_assets/13_Animations/idle.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "idle_look_around",
+   "file": "roblox_assets/13_Animations/idle_look_around.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 5
+    }
+   ]
+  },
+  {
+   "id": "jump",
+   "file": "roblox_assets/13_Animations/jump.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "id": "kick_high",
+   "file": "roblox_assets/13_Animations/kick_high.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.87
+    }
+   ]
+  },
+  {
+   "id": "kick_spin",
+   "file": "roblox_assets/13_Animations/kick_spin.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "knock_door",
+   "file": "roblox_assets/13_Animations/knock_door.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "id": "knocked_out",
+   "file": "roblox_assets/13_Animations/knocked_out.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "id": "land",
+   "file": "roblox_assets/13_Animations/land.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "laugh",
+   "file": "roblox_assets/13_Animations/laugh.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "lean_on_wall",
+   "file": "roblox_assets/13_Animations/lean_on_wall.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3.6
+    }
+   ]
+  },
+  {
+   "id": "lie_and_kick_feet",
+   "file": "roblox_assets/13_Animations/lie_and_kick_feet.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "look_at_phone",
+   "file": "roblox_assets/13_Animations/look_at_phone.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "nod_yes",
+   "file": "roblox_assets/13_Animations/nod_yes.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "open_door",
+   "file": "roblox_assets/13_Animations/open_door.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "phone_call",
+   "file": "roblox_assets/13_Animations/phone_call.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "pick_up",
+   "file": "roblox_assets/13_Animations/pick_up.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.7
+    }
+   ]
+  },
+  {
+   "id": "point_forward",
+   "file": "roblox_assets/13_Animations/point_forward.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "power_blast",
+   "file": "roblox_assets/13_Animations/power_blast.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "power_charge",
+   "file": "roblox_assets/13_Animations/power_charge.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "pray",
+   "file": "roblox_assets/13_Animations/pray.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "propose",
+   "file": "roblox_assets/13_Animations/propose.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "pull",
+   "file": "roblox_assets/13_Animations/pull.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "punch_left",
+   "file": "roblox_assets/13_Animations/punch_left.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.5
+    }
+   ]
+  },
+  {
+   "id": "punch_right",
+   "file": "roblox_assets/13_Animations/punch_right.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.63
+    }
+   ]
+  },
+  {
+   "id": "push",
+   "file": "roblox_assets/13_Animations/push.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "read_book",
+   "file": "roblox_assets/13_Animations/read_book.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "roll_dodge",
+   "file": "roblox_assets/13_Animations/roll_dodge.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.93
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "file": "roblox_assets/13_Animations/run.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.67
+    }
+   ]
+  },
+  {
+   "id": "run_ninja",
+   "file": "roblox_assets/13_Animations/run_ninja.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.57
+    }
+   ]
+  },
+  {
+   "id": "run_scared",
+   "file": "roblox_assets/13_Animations/run_scared.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.57
+    }
+   ]
+  },
+  {
+   "id": "salute",
+   "file": "roblox_assets/13_Animations/salute.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "scared",
+   "file": "roblox_assets/13_Animations/scared.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "shake_head_no",
+   "file": "roblox_assets/13_Animations/shake_head_no.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "shocked",
+   "file": "roblox_assets/13_Animations/shocked.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "shrug",
+   "file": "roblox_assets/13_Animations/shrug.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "shy",
+   "file": "roblox_assets/13_Animations/shy.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "id": "sit_chair",
+   "file": "roblox_assets/13_Animations/sit_chair.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "sit_down",
+   "file": "roblox_assets/13_Animations/sit_down.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "id": "sit_on_floor",
+   "file": "roblox_assets/13_Animations/sit_on_floor.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "sit_sad",
+   "file": "roblox_assets/13_Animations/sit_sad.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "file": "roblox_assets/13_Animations/sleep.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "slide",
+   "file": "roblox_assets/13_Animations/slide.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "slow_dance_follow",
+   "file": "roblox_assets/13_Animations/slow_dance_follow.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "slow_dance_lead",
+   "file": "roblox_assets/13_Animations/slow_dance_lead.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3
+    }
+   ]
+  },
+  {
+   "id": "sneak",
+   "file": "roblox_assets/13_Animations/sneak.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.7
+    }
+   ]
+  },
+  {
+   "id": "sneeze",
+   "file": "roblox_assets/13_Animations/sneeze.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "sofa_sit",
+   "file": "roblox_assets/13_Animations/sofa_sit.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "sofa_sit_down",
+   "file": "roblox_assets/13_Animations/sofa_sit_down.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.9
+    }
+   ]
+  },
+  {
+   "id": "sofa_stand_up",
+   "file": "roblox_assets/13_Animations/sofa_stand_up.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "sofa_watch_tv",
+   "file": "roblox_assets/13_Animations/sofa_watch_tv.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "stand_up",
+   "file": "roblox_assets/13_Animations/stand_up.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "id": "swim",
+   "file": "roblox_assets/13_Animations/swim.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.3
+    }
+   ]
+  },
+  {
+   "id": "sword_block",
+   "file": "roblox_assets/13_Animations/sword_block.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.8
+    }
+   ]
+  },
+  {
+   "id": "sword_draw",
+   "file": "roblox_assets/13_Animations/sword_draw.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.1
+    }
+   ]
+  },
+  {
+   "id": "sword_jump_attack",
+   "file": "roblox_assets/13_Animations/sword_jump_attack.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "sword_slash",
+   "file": "roblox_assets/13_Animations/sword_slash.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "sword_slash_back",
+   "file": "roblox_assets/13_Animations/sword_slash_back.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.67
+    }
+   ]
+  },
+  {
+   "id": "sword_spin",
+   "file": "roblox_assets/13_Animations/sword_spin.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "sword_stab",
+   "file": "roblox_assets/13_Animations/sword_stab.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.7
+    }
+   ]
+  },
+  {
+   "id": "sword_stance",
+   "file": "roblox_assets/13_Animations/sword_stance.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "sword_victory",
+   "file": "roblox_assets/13_Animations/sword_victory.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "talk",
+   "file": "roblox_assets/13_Animations/talk.glb",
+   "mb": 0.04,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 4
+    }
+   ]
+  },
+  {
+   "id": "talk_angry",
+   "file": "roblox_assets/13_Animations/talk_angry.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2.4
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "file": "roblox_assets/13_Animations/think.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3.6
+    }
+   ]
+  },
+  {
+   "id": "throw",
+   "file": "roblox_assets/13_Animations/throw.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.93
+    }
+   ]
+  },
+  {
+   "id": "thumbs_up",
+   "file": "roblox_assets/13_Animations/thumbs_up.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "tired",
+   "file": "roblox_assets/13_Animations/tired.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.6
+    }
+   ]
+  },
+  {
+   "id": "type_computer",
+   "file": "roblox_assets/13_Animations/type_computer.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.2
+    }
+   ]
+  },
+  {
+   "id": "uppercut",
+   "file": "roblox_assets/13_Animations/uppercut.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.73
+    }
+   ]
+  },
+  {
+   "id": "victory",
+   "file": "roblox_assets/13_Animations/victory.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  },
+  {
+   "id": "wake_up",
+   "file": "roblox_assets/13_Animations/wake_up.glb",
+   "mb": 0.03,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 3.2
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "file": "roblox_assets/13_Animations/walk.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1
+    }
+   ]
+  },
+  {
+   "id": "walk_cool",
+   "file": "roblox_assets/13_Animations/walk_cool.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.13
+    }
+   ]
+  },
+  {
+   "id": "walk_cute",
+   "file": "roblox_assets/13_Animations/walk_cute.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 0.83
+    }
+   ]
+  },
+  {
+   "id": "walk_injured",
+   "file": "roblox_assets/13_Animations/walk_injured.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.4
+    }
+   ]
+  },
+  {
+   "id": "walk_sad",
+   "file": "roblox_assets/13_Animations/walk_sad.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.5
+    }
+   ]
+  },
+  {
+   "id": "wave_hello",
+   "file": "roblox_assets/13_Animations/wave_hello.glb",
+   "mb": 0.02,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 1.8
+    }
+   ]
+  },
+  {
+   "id": "write_at_desk",
+   "file": "roblox_assets/13_Animations/write_at_desk.glb",
+   "mb": 0.01,
+   "tris": 0,
+   "size": [
+    null,
+    null,
+    null
+   ],
+   "anims": [
+    {
+     "name": "Animation",
+     "dur": 2
+    }
+   ]
+  }
+ ],
+ "props": [],
+ "hair": [],
+ "faces": [
+  {
+   "id": "inox_face",
+   "name": "Inox",
+   "folder": "roblox_assets/14_Faces/Inox/",
+   "files": [
+    "roblox_assets/14_Faces/Inox/blush_L.png",
+    "roblox_assets/14_Faces/Inox/blush_R.png",
+    "roblox_assets/14_Faces/Inox/blush_heavy.png",
+    "roblox_assets/14_Faces/Inox/brow_L.png",
+    "roblox_assets/14_Faces/Inox/brow_R.png",
+    "roblox_assets/14_Faces/Inox/browangry_L.png",
+    "roblox_assets/14_Faces/Inox/browangry_R.png",
+    "roblox_assets/14_Faces/Inox/browsad_L.png",
+    "roblox_assets/14_Faces/Inox/browsad_R.png",
+    "roblox_assets/14_Faces/Inox/browup_L.png",
+    "roblox_assets/14_Faces/Inox/browup_R.png",
+    "roblox_assets/14_Faces/Inox/dark.png",
+    "roblox_assets/14_Faces/Inox/dot_L.png",
+    "roblox_assets/14_Faces/Inox/dot_R.png",
+    "roblox_assets/14_Faces/Inox/heart_L.png",
+    "roblox_assets/14_Faces/Inox/heart_R.png",
+    "roblox_assets/14_Faces/Inox/iris_L.png",
+    "roblox_assets/14_Faces/Inox/iris_R.png",
+    "roblox_assets/14_Faces/Inox/irisplain_L.png",
+    "roblox_assets/14_Faces/Inox/irisplain_R.png",
+    "roblox_assets/14_Faces/Inox/irisred_L.png",
+    "roblox_assets/14_Faces/Inox/irisred_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Angry_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Angry_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink1_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink1_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink2_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink2_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink3_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink3_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink4_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Blink4_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Closed_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Closed_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Happy_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Happy_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Open_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Open_R.png",
+    "roblox_assets/14_Faces/Inox/lash_Sleepy_L.png",
+    "roblox_assets/14_Faces/Inox/lash_Sleepy_R.png",
+    "roblox_assets/14_Faces/Inox/layers.json",
+    "roblox_assets/14_Faces/Inox/mouth_Annoyed.png",
+    "roblox_assets/14_Faces/Inox/mouth_BigSmirk.png",
+    "roblox_assets/14_Faces/Inox/mouth_Cat.png",
+    "roblox_assets/14_Faces/Inox/mouth_Cry.png",
+    "roblox_assets/14_Faces/Inox/mouth_Evil.png",
+    "roblox_assets/14_Faces/Inox/mouth_Fang.png",
+    "roblox_assets/14_Faces/Inox/mouth_Flat.png",
+    "roblox_assets/14_Faces/Inox/mouth_Frown.png",
+    "roblox_assets/14_Faces/Inox/mouth_Grin.png",
+    "roblox_assets/14_Faces/Inox/mouth_Happy.png",
+    "roblox_assets/14_Faces/Inox/mouth_Laugh.png",
+    "roblox_assets/14_Faces/Inox/mouth_Line.png",
+    "roblox_assets/14_Faces/Inox/mouth_Mumble.png",
+    "roblox_assets/14_Faces/Inox/mouth_Neutral.png",
+    "roblox_assets/14_Faces/Inox/mouth_O.png",
+    "roblox_assets/14_Faces/Inox/mouth_Oh.png",
+    "roblox_assets/14_Faces/Inox/mouth_Open.png",
+    "roblox_assets/14_Faces/Inox/mouth_Pout.png",
+    "roblox_assets/14_Faces/Inox/mouth_Sad.png",
+    "roblox_assets/14_Faces/Inox/mouth_Scream.png",
+    "roblox_assets/14_Faces/Inox/mouth_Shout.png",
+    "roblox_assets/14_Faces/Inox/mouth_SideTalk.png",
+    "roblox_assets/14_Faces/Inox/mouth_Small.png",
+    "roblox_assets/14_Faces/Inox/mouth_SmallO.png",
+    "roblox_assets/14_Faces/Inox/mouth_Smile.png",
+    "roblox_assets/14_Faces/Inox/mouth_Smirk.png",
+    "roblox_assets/14_Faces/Inox/mouth_Speak.png",
+    "roblox_assets/14_Faces/Inox/mouth_Talk.png",
+    "roblox_assets/14_Faces/Inox/mouth_Teeth.png",
+    "roblox_assets/14_Faces/Inox/mouth_Wave.png",
+    "roblox_assets/14_Faces/Inox/mouth_Wobble.png",
+    "roblox_assets/14_Faces/Inox/mouth_Yell.png",
+    "roblox_assets/14_Faces/Inox/shine_L.png",
+    "roblox_assets/14_Faces/Inox/shine_R.png",
+    "roblox_assets/14_Faces/Inox/socket_L.png",
+    "roblox_assets/14_Faces/Inox/socket_R.png",
+    "roblox_assets/14_Faces/Inox/star_L.png",
+    "roblox_assets/14_Faces/Inox/star_R.png",
+    "roblox_assets/14_Faces/Inox/sweat.png",
+    "roblox_assets/14_Faces/Inox/tears_L.png",
+    "roblox_assets/14_Faces/Inox/tears_R.png",
+    "roblox_assets/14_Faces/Inox/water_L.png",
+    "roblox_assets/14_Faces/Inox/water_R.png",
+    "roblox_assets/14_Faces/Inox/white_Angry_L.png",
+    "roblox_assets/14_Faces/Inox/white_Angry_R.png",
+    "roblox_assets/14_Faces/Inox/white_Blink1_L.png",
+    "roblox_assets/14_Faces/Inox/white_Blink1_R.png",
+    "roblox_assets/14_Faces/Inox/white_Blink2_L.png",
+    "roblox_assets/14_Faces/Inox/white_Blink2_R.png",
+    "roblox_assets/14_Faces/Inox/white_Blink3_L.png",
+    "roblox_assets/14_Faces/Inox/white_Blink3_R.png",
+    "roblox_assets/14_Faces/Inox/white_Blink4_L.png",
+    "roblox_assets/14_Faces/Inox/white_Blink4_R.png",
+    "roblox_assets/14_Faces/Inox/white_Open_L.png",
+    "roblox_assets/14_Faces/Inox/white_Open_R.png",
+    "roblox_assets/14_Faces/Inox/white_Sleepy_L.png",
+    "roblox_assets/14_Faces/Inox/white_Sleepy_R.png"
+   ]
+  }
+ ]
+}
