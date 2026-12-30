@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Monster animation studio</title>
+<meta name="claude:search" content="A dark 3D studio with five terrifying creatures: a starved antlered stalker, a skinless hound, a skull-faced spider, a five-jawed worm and a deep-sea horror. Play 30 ready-made moves, or drag the joints to pose a monster, set keys on a timeline and make your own animation without Blender. Save it as a video or a GLB 3D file. Also: creature animator, monster maker, 3D pose tool, horror character rig.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#170b0c;--panel:#231112;--line:#4a2624;--ink:#f1e6d3;--dim:#c2a998;--red:#d93a2b;--bone:#e8d9bb}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.4 "Alegreya Sans",system-ui,sans-serif;display:grid;grid-template:auto minmax(0,1fr) auto/minmax(0,1fr);overflow:hidden;-webkit-user-select:none;user-select:none}
+button,select,input{font:inherit;color:inherit}button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:2px solid var(--bone);outline-offset:2px}
+.b{min-height:44px;padding:0 14px;border:1px solid var(--line);background:#321819;border-radius:6px;white-space:nowrap}.b:hover{background:#43201f}.b:disabled{opacity:.4;cursor:default}
+.b[aria-pressed=true],.b.go{background:var(--red);border-color:var(--red);color:#fff}
+.row{display:flex;gap:8px;align-items:center;overflow-x:auto;scrollbar-width:none;padding:3px 0}.row::-webkit-scrollbar{display:none}.row>*{flex:none}
+header{display:flex;align-items:center;gap:8px 18px;padding:8px 16px;background:var(--panel);border-bottom:1px solid var(--line);--claude-color:var(--ink);--claude-background:transparent;--claude-height:44px}
+h1{font:700 24px/1 "Grenze Gotisch",Georgia,serif;margin:0;white-space:nowrap}
+#pick{flex:1;gap:2px}#pick button{display:flex;align-items:center;gap:8px;min-height:46px;padding:2px 9px 2px 3px;border:1px solid transparent;background:none;border-radius:8px;font:500 19px/1 "Grenze Gotisch",Georgia,serif}
+#pick img{width:40px;height:40px;border-radius:6px;object-fit:cover;background:#000}#pick button[aria-pressed=true]{background:#43201f;border-color:var(--red)}
+main{position:relative;min-height:0;display:grid;grid-template-columns:minmax(0,1fr)}#stage{position:relative;overflow:hidden;min-height:0;background:#0c0707}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}#dots{pointer-events:none}
+#name{position:absolute;left:16px;top:10px;pointer-events:none;text-shadow:0 1px 10px #000}#name b{display:block;font:700 clamp(32px,6vw,52px)/1 "Grenze Gotisch",Georgia,serif}#name span{color:var(--dim);font-size:17px}
+#load{position:absolute;inset:0;display:grid;place-content:center;gap:10px;text-align:center;background:#0c0707d9;font-size:18px}#load i{display:block;height:6px;width:220px;background:#321819;border-radius:3px;overflow:hidden}#load i::before{content:"";display:block;height:100%;width:var(--w,0%);background:var(--red)}
+#side{position:absolute;right:12px;top:12px;width:min(264px,46%);background:#231112f2;border:1px solid var(--line);border-radius:10px;padding:10px 14px 12px;display:grid;gap:6px;max-height:calc(100% - 24px);overflow:auto}
+#side b{font:700 23px/1.1 "Grenze Gotisch",Georgia,serif}#side label{display:grid;grid-template-columns:1fr auto;font-size:15px;color:var(--dim)}#side label input{grid-column:1/3}
+input[type=range]{accent-color:var(--red);width:100%;height:28px;margin:0}
+footer{background:var(--panel);border-top:1px solid var(--line);padding:6px 16px calc(8px + env(safe-area-inset-bottom,0px));display:grid;gap:4px}
+#line{position:relative;height:64px;touch-action:none;cursor:pointer;margin:0 10px}#rail{position:absolute;inset:8px 0;background:#120808;border:1px solid var(--line);border-radius:6px}
+#ticks span{position:absolute;bottom:9px;font-size:13px;color:#9b8072;transform:translateX(-50%);pointer-events:none}
+.k{position:absolute;top:13px;width:22px;height:22px;margin-left:-11px;padding:0;background:var(--bone);border:0;border-radius:3px;transform:rotate(45deg) scale(.78);touch-action:none}.k.on{background:var(--red)}.k::after{content:"";position:absolute;inset:-9px}
+.s{position:absolute;top:36px;height:20px;padding:0 6px;font-size:13px;line-height:20px;border:0;border-radius:4px;background:#74493a;transform:translateX(-4px);touch-action:none}.s.on{background:var(--red)}
+#head{position:absolute;top:0;bottom:0;width:2px;background:var(--red);pointer-events:none}#head::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top-color:var(--red)}
+.f{display:flex;align-items:center;gap:6px;color:var(--dim)}select,input[type=number]{min-height:44px;background:#321819;border:1px solid var(--line);border-radius:6px;padding:0 8px;font-size:16px}input[type=number]{width:74px}
+#say{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:#231112f2;border:1px solid var(--line);border-radius:8px;padding:8px 14px;max-width:min(560px,92%);text-align:center;pointer-events:none}
+dialog{color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:12px;width:min(480px,calc(100% - 32px));padding:18px 20px}dialog::backdrop{background:#0009}dialog h2{font:700 30px/1.1 "Grenze Gotisch",Georgia,serif;margin:0 0 10px}dialog p{margin:6px 0 12px;color:var(--dim)}dialog .row{flex-wrap:wrap;margin-bottom:8px}
+#bar{height:8px;background:#120808;border-radius:4px;overflow:hidden}#bar i{display:block;height:100%;width:0;background:var(--red)}[hidden]{display:none!important}
+@media(max-width:700px){header{flex-wrap:wrap;padding:8px 12px 4px}h1{flex:1;font-size:19px;white-space:normal}#watch,#pose{padding:0 11px}#pick{order:3;flex:1 0 100%}#pick button{font-size:18px}#pick img{width:38px;height:38px}#side{top:auto;bottom:8px;right:8px;width:min(216px,56%);padding:8px 10px}#name span{font-size:15px}footer{padding-inline:12px}}
+@media(max-height:620px){#name b{font-size:30px}#line{height:58px}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/","mp4-muxer":"https://cdn.jsdelivr.net/npm/mp4-muxer@5.1.3/build/mp4-muxer.mjs"}}</script>
+</head><body>
+<header><h1>Monster animation studio</h1><div id="pick" class="row" role="group" aria-label="Pick a monster"></div>
+<div class="row"><button class="b" id="watch" aria-pressed="true">Watch</button><button class="b" id="pose" aria-pressed="false">Animate</button><claude-share></claude-share></div></header>
+<main><div id="stage"><canvas id="gl" aria-label="3D monster. Drag to look around."></canvas><canvas id="dots"></canvas><div id="name"><b></b><span></span></div>
+<div id="side" hidden><b id="bn">Head</b><label>Nod <output id="o0">0</output><input id="r0" type="range" min="-180" max="180"></label><label>Turn <output id="o1">0</output><input id="r1" type="range" min="-180" max="180"></label><label>Tilt <output id="o2">0</output><input id="r2" type="range" min="-90" max="90"></label><button class="b" id="zero">Reset this joint</button></div>
+<div id="say" role="status" hidden></div><div id="load" role="status"><span>Waking the monster</span><i></i></div></div></main>
+<footer>
+<div id="wbar"><div class="row" id="moves" role="group" aria-label="Moves"></div></div>
+<div id="pbar" hidden>
+<div class="row"><button class="b go" id="play">Play</button><button class="b" id="kdel">Delete key</button><button class="b" id="undo">Undo</button><button class="b" id="redo">Redo</button><button class="b" id="copy">Copy pose</button><button class="b" id="paste">Paste pose</button><button class="b" id="flip">Flip left / right</button><button class="b" id="small" aria-pressed="false">Finger joints</button><button class="b" id="plant" aria-pressed="true">Feet stay put</button><label class="f">Start from <select id="from"></select></label><label class="f">Add sound <select id="adds"></select></label></div>
+<div id="line"><div id="rail"></div><div id="ticks"></div><div id="keys"></div><div id="head"></div></div></div>
+<div class="row" id="opts"><label class="f po">Seconds <input id="len" type="number" min="0.5" max="20" step="0.5" value="3"></label><label class="f po">Motion <select id="ease"><option value="smooth">Smooth</option><option value="stop">Stop on each pose</option><option value="snap">Snappy</option><option value="line">Steady</option></select></label><button class="b po" id="loop" aria-pressed="true">Loop</button><button class="b po" id="clear">Start over</button><label class="f">Light <select id="light"><option value="crypt">Crypt</option><option value="blood">Blood moon</option><option value="abyss">Abyss</option><option value="studio">Studio</option><option value="green">Green screen</option></select></label><label class="f">Speed <select id="speed"><option value=".25">Slow motion</option><option value=".5">Half</option><option value="1" selected>Normal</option><option value="1.5">Fast</option></select></label><button class="b" id="spin" aria-pressed="false">Spin camera</button><button class="b" id="mute" aria-pressed="false">Sound on</button><button class="b" id="vid">Save video</button><button class="b" id="glb">Save 3D file</button></div>
+</footer>
+<dialog id="dv"><h2>Save video</h2><div class="row" id="shape" role="group" aria-label="Shape"><button class="b" data-s="1920x1080" aria-pressed="true">Wide 16:9</button><button class="b" data-s="1080x1920" aria-pressed="false">Tall 9:16</button><button class="b" data-s="1080x1080" aria-pressed="false">Square</button></div><div class="row"><label class="f" id="vml">Move <select id="vm"></select></label><label class="f">Repeat <select id="reps"><option>1</option><option>2</option><option>3</option><option>5</option></select></label><button class="b" id="vgreen" aria-pressed="false">Green background</button></div><p id="vsay">1080p, 30 frames a second, seen from the camera angle you have now.</p><div id="bar"><i></i></div><div class="row" style="margin:12px 0 0"><button class="b go" id="vgo">Make video</button><button class="b" id="vsave" hidden>Save to device</button><button class="b" id="vx">Close</button></div></dialog>
+<script type="module" src="app.js"></script></body></html>

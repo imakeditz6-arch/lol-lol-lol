@@ -1,0 +1,6 @@
+{
+  "name": "monster-studio-tools",
+  "private": true,
+  "description": "Test scripts and offline builder for the Monster animation studio",
+  "devDependencies": { "esbuild": "0.21.5", "mp4-muxer": "5.1.3", "three": "0.160.0" }
+}

@@ -1,0 +1,1 @@
+const t=require('./t.js');(async()=>{const id=process.argv[2]; const{pg,log,close}=await t.open(); if(id!='gaunt'){await pg.evaluate(i=>__s.pickM(i),id); await pg.waitForTimeout(500)} await pg.waitForTimeout(2500); await pg.screenshot({path:`/home/user/blender-on-claude-computer/dragons/creatures/build/w_${id}.png`}); console.log(id,log.join('\n')||'no errors'); await close()})()
