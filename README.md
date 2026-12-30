@@ -5,7 +5,7 @@ Vertical story videos in the "In This Town" style: 3D town, blocky characters, r
 ## Make a video for free (phone is OK)
 1. Give Claude the file [loop-stories.skill](https://github.com/imakeditz6-arch/lol-lol-lol/raw/main/loop-stories.skill) (claude.ai: Customize, Skills, +, upload). Tell your story. Claude gives you a **story code**.
 2. Open the free video maker: https://colab.research.google.com/github/imakeditz6-arch/lol-lol-lol/blob/main/Loop_Stories.ipynb
-3. Press the play buttons 1 to 5 from top to bottom. The draft comes first, then 720p or 1080p.
+3. Press button 1 and paste the code: you get the draft. If it is good, press button 2: you get the full video in 720p or 1080p.
 
 ## With Claude Code
 Give Claude the link of this repo and say: use the loop-stories skill.

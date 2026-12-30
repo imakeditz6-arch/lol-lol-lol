@@ -25,8 +25,8 @@ The owner does not pay for Claude Code. The free video maker is a Google Colab p
 1. Do steps 1, 2 and 4 below (story, script with tags, monster pictures). The voice is chosen in the video maker: made there, or the owner's own recording.
 2. Write `stories/NAME/script.txt`, `scenes.py` and `sound_plan.py` with the same care as in step 5. There are no test pictures here, so stay close to the cameras and places of the two example stories.
 3. Run `python3 scripts/story_code.py check NAME` until it says STORY OK. Then `python3 scripts/story_code.py pack NAME`.
-4. Give the whole STORY CODE in one code block (from `=== STORY` to `=== END ===`) and the link. Tell the owner: open the link, sign in with Google, press the play buttons 1 to 5 from top to bottom, paste the code in step 2. The draft comes first, then 720p or 1080p.
-5. If the draft needs a change or shows a STOP text, change the files, check again and give the whole new code. The owner pastes it in step 2 again.
+4. Give the whole STORY CODE in one code block (from `=== STORY` to `=== END ===`) and the link. Tell the owner: "Open the link, press button 1, paste the code. When the draft is good, press button 2." Nothing more: long explanations confuse them. Button 1 makes the voice, the sound and the draft, button 2 the full video in 720p or 1080p.
+5. If the draft needs a change or shows a STOP text, change the files, check again and give the whole new code. The owner presses button 1 again and pastes it.
 A free Google account does not always get a graphics card. Without one it still works, but the full video takes hours. Say this if they ask about time.
 
 ## The steps. One at a time, in this order
