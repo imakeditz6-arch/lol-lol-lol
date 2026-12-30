@@ -1,5 +1,7 @@
 """hear_mix.py STORY MIX: is every line still understood in the full mix? (speech recognition, 3 at a time)"""
-import sys, json, glob, re, numpy as np, soundfile as sf, sherpa_onnx as s
+import os, sys
+if not os.path.exists('tools/whisper'): sys.exit(print('words not checked (small setup)'))
+import json, glob, re, numpy as np, soundfile as sf, sherpa_onnx as s
 from scipy.signal import resample_poly
 W = 'tools/whisper/base.en-'
 R = s.OfflineRecognizer.from_whisper(encoder=W + 'encoder.int8.onnx', decoder=W + 'decoder.int8.onnx', tokens=W + 'tokens.txt', num_threads=4)

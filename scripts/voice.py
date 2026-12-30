@@ -18,8 +18,9 @@ if sys.argv[1] == '--samples':
     A = []
     for i in range(10): A += [trim(say(f'Voice {"one two three four five six seven eight nine ten".split()[i]}. {sys.argv[2]}', i, 1.05, 0)), np.zeros(SR // 2)]
     sf.write(ROOT + '/tools/voices.wav', np.concatenate(A), SR); print('tools/voices.wav (voice one = number 0 in VOICES)'); sys.exit()
-story = sys.argv[1]; D = f'{ROOT}/stories/{story}/'; L = script(story); hear = listener(); f = D + 'voices.json'; VOICES.update(json.load(open(f)) if os.path.exists(f) else {}); level = lambda a: a * .1 / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
+story = sys.argv[1]; D = f'{ROOT}/stories/{story}/'; L = script(story); hear = listener() if os.path.exists(ROOT + '/tools/whisper') else None; f = D + 'voices.json'; VOICES.update(json.load(open(f)) if os.path.exists(f) else {}); level = lambda a: a * .1 / np.sqrt((a[np.abs(a) > .02] ** 2).mean())
 for l in L: assert l['who'] in VOICES, f"no voice for {l['who']}. Voices: {list(VOICES)}. Add your own in stories/{story}/voices.json"
+if not os.path.exists(ROOT + '/tools/pocket') and VOICES['grandpa'][0] == 'pocket': VOICES['grandpa'] = [8, 1.0, 105, .97]   # the small setup has no extra grandpa voice
 G = []   # lines that belong together are said in one breath: sounds much more natural
 for i, l in enumerate(L):
     p = L[i - 1] if i else None
@@ -35,7 +36,7 @@ A, WD, t = [np.zeros(1323)], [], .03
 for g in G:
     v, sp, want, tempo = VOICES[L[g[0]]['who']]; X = [L[i]['words'] for i in g]; txt = ' '.join(L[i]['text'] for i in g); C = []
     for seed in range(8):
-        a = trim(say(txt, v, sp * L[g[0]]['speed'], seed)); h = hear(a, SR); m = difflib.SequenceMatcher(None, norm(txt), norm(h)).ratio()
+        a = trim(say(txt, v, sp * L[g[0]]['speed'], seed)); h = hear(a, SR) if hear else txt; m = difflib.SequenceMatcher(None, norm(txt), norm(h)).ratio()
         try: Z = cut(a, X)
         except Exception: continue
         P = [pitch(z) for z in Z]; off = [abs(12 * np.log2(max(p, 40) / want)) if want else 0 for p in P]; C.append(((1 - m) * 40 + max(off) + np.mean(off), m, Z, h, P))

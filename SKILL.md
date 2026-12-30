@@ -15,19 +15,19 @@ The owner tells or approves a story, and this skill turns it into a finished vid
 - Be honest about sound: it can be measured here, not heard.
 
 ## First: can this Claude render?
-Run `bash scripts/check.sh`. It needs about 15 GB of memory, 4 processors, Chromium with Playwright, ffmpeg and internet (Claude Code in the cloud has this).
-If `engine/town.js` is not here (this is the small skill file) and the computer is strong enough, get everything first: `git clone --depth 1 https://github.com/ENGINE_REPO` (`engine_repo` in `config.json`) and work in that folder.
-If it says NOT READY (for example the free claude.ai chat), use **the free way** below. Say it simply: "I write everything, the free video maker makes the video." Never promise a video file from this chat.
-Then run once: `bash scripts/setup.sh` (add the word `grandpa` if the old man speaks).
+If `engine/town.js` is not here (this is the small skill file), get everything first: `git clone --depth 1 https://github.com/imakeditz6-arch/lol-lol-lol` and work in that folder.
+Run `bash scripts/check.sh`. It says one of these:
+- **READY** (Claude Code in the cloud): `bash scripts/setup.sh` once (add the word `grandpa` if the old man speaks), then the steps below.
+- **SMALL** (for example the free claude.ai chat): **the small way** below.
+- **NOT READY**: say honestly what is missing. If only the browser is missing, try `npm install -g playwright && npx playwright install chromium` once. If it stays NOT READY, make the story, the script and the scenes here, and never promise a video from this chat. There is also a Google page that can render (`free_video_maker` in `config.json`, needs `python3 scripts/story_code.py pack NAME`), but the owner does not like it: name it only if they ask.
 
-## The free way (Claude cannot render here)
-The owner does not pay for Claude Code. The free video maker is a Google Colab page (`free_video_maker` in `config.json`) that does voice, sound, draft and full video with the same engine.
-1. Do steps 1, 2 and 4 below (story, script with tags, monster pictures). The voice is chosen in the video maker: made there, or the owner's own recording.
-2. Write `stories/NAME/script.txt`, `scenes.py` and `sound_plan.py` with the same care as in step 5. There are no test pictures here, so stay close to the cameras and places of the two example stories.
-3. Run `python3 scripts/story_code.py check NAME` until it says STORY OK. Then `python3 scripts/story_code.py pack NAME`.
-4. Give the whole STORY CODE in one code block (from `=== STORY` to `=== END ===`) and the link. Tell the owner: "Open the link, press button 1, paste the code. When the draft is good, press button 2." Nothing more: long explanations confuse them. Button 1 makes the voice, the sound and the draft, button 2 the full video in 720p or 1080p.
-5. If the draft needs a change or shows a STOP text, change the files, check again and give the whole new code. The owner presses button 1 again and pastes it.
-A free Google account does not always get a graphics card. Without one it still works, but the full video takes hours. Say this if they ask about time.
+## The small way (free claude.ai chat)
+The same steps, the same engine, models, voice and sounds. Only these commands are different:
+- `bash scripts/setup.sh free` once. Every message may start on an empty computer: if the folder is gone, clone and set up again, and write the story files again from the chat.
+- Draft: `bash scripts/free.sh NAME draft`. Full: `bash scripts/free.sh NAME 720` (or 1080, about twice as slow).
+- It stops by itself after 200 seconds and says NOT FINISHED. Run the same command again until it says FINISHED. Do not explain every run to the owner. If this computer stops commands earlier, use `SEC=90 bash scripts/free.sh ...`.
+- Free messages are limited, so keep the video 10 to 20 seconds, one or two people and one monster in a scene (no big crowd), and make a longer story in parts. If the limit is near, send what is finished.
+- Words are not checked by a speech recognizer here, so keep the sounds a little quieter than the voice.
 
 ## The steps. One at a time, in this order
 1. **Ask for the story.** "What is the story about?" If the owner has no idea, offer three hooks of one second each. Then write the script: first line is the hook, short sentences, 30 to 40 lines for about 45 seconds, one new thing every 2 to 3 seconds. A loop story ends so that the first line fits right after the last. A part story stops at the biggest moment, with "Follow for part two!" as the last line.
