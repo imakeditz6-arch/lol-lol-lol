@@ -1,0 +1,7 @@
+<!doctype html><meta charset=utf-8><style>body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"./engine/vendor/three.module.js","three/addons/":"./engine/vendor/jsm/"}}</script>
+<script type="module">
+import { play } from './engine/town.js'; const Q = new URLSearchParams(location.search), k = +(Q.get('scale') || 1);
+const P = await play({ W: 1080 * k, H: 1920 * k, base: Q.get('base'), dir: `stories/${Q.get('story')}/`, samples: +(Q.get('samples') || 1), words: Q.get('words') !== '0', aa: +(Q.get('aa') ?? 4), only: Q.get('only') ? Q.get('only').split(',').map(Number) : null });
+window.P = P; window.info = { D: P.D, shots: P.shots }; window.renderFrame = async t => (await P.frame(t)).toDataURL('image/jpeg', .95); window.done = true;
+</script>
