@@ -1,8 +1,0 @@
-// node scripts/gpu.cjs: is there a real graphics card that the hidden browser can use? Writes cache/gpu.json if yes (then everything renders much faster). Without one nothing changes.
-let pw; try { pw = require('playwright'); } catch { pw = require(require('child_process').execSync('npm root -g').toString().trim() + '/playwright'); }
-const fs = require('fs'), path = require('path'), f = path.resolve(__dirname, '../cache/gpu.json'), base = ['--ignore-gpu-blocklist', '--enable-gpu', '--no-sandbox'];
-const TRY = [['--use-gl=angle', '--use-angle=vulkan', '--enable-features=Vulkan', '--disable-vulkan-surface'], ['--use-gl=angle', '--use-angle=gl-egl'], ['--use-gl=egl'], ['--use-gl=angle', '--use-angle=gl']];
-(async () => { fs.rmSync(f, { force: true }); for (const channel of ['chromium', null]) for (const t of TRY) { let b; try { const args = [...t, ...base]; b = await pw.chromium.launch({ args, timeout: 30000, ...(channel ? { channel } : {}) }); const p = await b.newPage();
-  const n = await p.evaluate(() => { const g = document.createElement('canvas').getContext('webgl2'); if (!g) return 'no webgl'; const e = g.getExtension('WEBGL_debug_renderer_info'); return g.getParameter(e ? e.UNMASKED_RENDERER_WEBGL : g.RENDERER) + ''; }); console.log(' ', t.slice(-1)[0], '->', n);
-  if (!/swiftshader|llvmpipe|software|no webgl/i.test(n)) { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify({ args, channel, card: n })); console.log('GRAPHICS CARD OK:', n); await b.close(); process.exit(0); } await b.close(); } catch (e) { console.log(' ', t.slice(-1)[0], '-> does not start'); try { await b.close(); } catch {} } }
-  console.log('NO GRAPHICS CARD: it still works, only slower'); process.exit(0); })();
