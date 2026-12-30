@@ -1,0 +1,10 @@
+cache/
+tools/
+__pycache__/
+stories/*/draft/
+stories/*/full*/
+stories/*/free*/
+stories/*/send/
+stories/*/stills*
+stories/*/*.wav
+stories/*/DRAFT_OK

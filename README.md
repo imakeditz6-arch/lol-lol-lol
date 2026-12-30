@@ -1,10 +1,36 @@
-# Monster Forge
+# Loop Stories + Monster Forge
+
+Story video maker with its own 3D characters, monsters, towns and sounds.
+
+## Claude, start here
+
+The owner gives you this link to make a story video. The full guide is `loop-stories/SKILL.md`.
+
+1. Get only the video maker. Do not download the whole repo, it is 1.3 GB:
+   ```bash
+   git clone --depth 1 --filter=blob:none --sparse https://github.com/imakeditz6-arch/lol-lol-lol ~/repo
+   cd ~/repo && git sparse-checkout set loop-stories && cp -r loop-stories ~/loop-stories && cd ~/loop-stories
+   ```
+2. Read `SKILL.md` and follow it step by step. Models and sounds are downloaded by themselves when a story needs them.
+3. Begin by asking the owner: "What is the story about?" Then script, voice, monster choice, **draft first**, "720p or 1080p?", full video.
+
+Use simple English and short messages. Everything in the videos is in English.
+
+## For the owner
+
+Send this to Claude:
+
+> Use the skill in this repo and make a story: https://github.com/imakeditz6-arch/lol-lol-lol
+
+In claude.ai, "Code execution and file creation" must be on in Settings. If the link does not work there, upload the file `loop-stories.skill` under Customize, Skills.
+
+# What is in this repo
 
 3D models, pictures and videos made with Blender from code, on Claude's cloud computer.
 
 ![Five monsters](dragons/creatures_poster_4k.png)
 
-## What is inside
+## Monsters and dragons
 
 | Project | Finished files | Code |
 | --- | --- | --- |
@@ -31,7 +57,7 @@ All the Roblox style models are in `roblox_assets/`. Every folder has a picture 
 | `12_Powers` | effect pictures, sounds, videos on black, a Roblox power pack |
 | `13_Animations` | 125 moves for the characters |
 | `14_Faces` | eyes and mouths |
-| `15_Extras` | 186 Roblox builds, the modelling kit, the Loop Stories skill |
+| `15_Extras` | 186 Roblox builds, the modelling kit, an old Loop Stories version (use the folder `loop-stories` instead) |
 | `16_Sounds` | 188 sound effects and music, lossless, all CC0 (`SOURCES.md`) |
 
 `manifest.json` is the list that the Loop Stories skill reads to find characters, places, moves and faces.
